@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="pcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="shampooGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="soapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+    <linearGradient id="toothpasteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="lotionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+    <linearGradient id="deoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="400" fill="url(#pcBg)"/>
+
+  <!-- Shampoo bottle (left) -->
+  <g transform="translate(100, 180)">
+    <path d="M-25 50 L-25 -120 Q-25 -140 -5 -140 L5 -140 Q25 -140 25 -120 L25 50 Z" fill="url(#shampooGrad)" stroke="#facc15" stroke-width="1"/>
+    <path d="M-25 -120 L-5 -140 L5 -140 L25 -120" fill="#fde047" opacity="0.3"/>
+    <ellipse cx="0" cy="-140" rx="15" ry="8" fill="url(#shampooGrad)" stroke="#facc15" stroke-width="1"/>
+    <ellipse cx="0" cy="-135" rx="10" ry="4" fill="#fef08a" opacity="0.5"/>
+    <!-- Pump -->
+    <rect x="-8" y="-150" width="16" height="15" rx="1" fill="#facc15"/>
+    <ellipse cx="0" cy="-150" rx="8" ry="3" fill="#eab308"/>
+    <!-- Label -->
+    <rect x="-20" y="-80" width="40" height="60" rx="2" fill="#fff" opacity="0.9"/>
+    <text x="0" y="-45" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#854d0e">SHAMPOO</text>
+    <text x="0" y="-30" text-anchor="middle" font-family="system-ui" font-size="8" fill="#b45309">500 ML</text>
+    <!-- Bubbles -->
+    <g fill="#bae6fd" opacity="0.6">
+      <circle cx="-40" cy="-50" r="6"/><circle cx="40" cy="-60" r="4"/><circle cx="-30" cy="-100" r="5"/>
+      <circle cx="35" cy="-90" r="3"/><circle cx="-50" cy="-20" r="4"/>
+    </g>
+  </g>
+
+  <!-- Body wash (right) -->
+  <g transform="translate(400, 180)">
+    <path d="M-25 50 L-25 -120 Q-25 -140 -5 -140 L5 -140 Q25 -140 25 -120 L25 50 Z" fill="#bae6fd" stroke="#0ea5e9" stroke-width="1"/>
+    <path d="M-25 -120 L-5 -140 L5 -140 L25 -120" fill="#7dd3fc" opacity="0.3"/>
+    <ellipse cx="0" cy="-140" rx="15" ry="8" fill="#bae6fd" stroke="#0ea5e9" stroke-width="1"/>
+    <ellipse cx="0" cy="-135" rx="10" ry="4" fill="#7dd3fc" opacity="0.5"/>
+    <!-- Pump -->
+    <rect x="-8" y="-150" width="16" height="15" rx="1" fill="#0ea5e9"/>
+    <ellipse cx="0" cy="-150" rx="8" ry="3" fill="#38bdf8"/>
+    <!-- Label -->
+    <rect x="-20" y="-80" width="40" height="60" rx="2" fill="#fff" opacity="0.9"/>
+    <text x="0" y="-45" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#0369a1">BODY WASH</text>
+    <text x="0" y="-30" text-anchor="middle" font-family="system-ui" font-size="8" fill="#0ea5e9">500 ML</text>
+    <!-- Bubbles -->
+    <g fill="#bae6fd" opacity="0.6">
+      <circle cx="-40" cy="-50" r="6"/><circle cx="40" cy="-60" r="4"/><circle cx="-30" cy="-100" r="5"/>
+      <circle cx="35" cy="-90" r="3"/><circle cx="-50" cy="-20" r="4"/>
+    </g>
+  </g>
+
+  <!-- Soap bars (center top) -->
+  <g transform="translate(250, 140)">
+    <g fill="url(#soapGrad)" stroke="#86efac" stroke-width="1">
+      <rect x="-50" y="0" width="100" height="45" rx="8"/>
+      <rect x="-45" y="5" width="90" height="35" rx="6" fill="#dcfce7" opacity="0.5"/>
+      <text x="0" y="30" text-anchor="middle" font-family="system-ui" font-size="14" font-weight="bold" fill="#166534">SOAP</text>
+    </g>
+    <g transform="translate(0, -60)" fill="url(#soapGrad)" stroke="#86efac" stroke-width="1">
+      <rect x="-50" y="0" width="100" height="45" rx="8"/>
+      <rect x="-45" y="5" width="90" height="35" rx="6" fill="#dcfce7" opacity="0.5"/>
+      <text x="0" y="30" text-anchor="middle" font-family="system-ui" font-size="14" font-weight="bold" fill="#166534">SOAP</text>
+    </g>
+    <!-- Leaf decoration -->
+    <g fill="#22c55e" opacity="0.5">
+      <ellipse cx="-60" cy="-30" rx="12" ry="6" transform="rotate(-30 -60 -30)"/>
+      <ellipse cx="60" cy="-30" rx="12" ry="6" transform="rotate(30 60 -30)"/>
+    </g>
+  </g>
+
+  <!-- Toothpaste (center) -->
+  <g transform="translate(250, 260)">
+    <path d="M-30 30 L-30 -70 Q-30 -90 -10 -90 L10 -90 Q30 -90 30 -70 L30 30 Z" fill="url(#toothpasteGrad)" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M-30 -70 L-10 -90 L10 -90 L30 -70" fill="#e2e8f0" opacity="0.5"/>
+    <ellipse cx="0" cy="-90" rx="10" ry="6" fill="url(#toothpasteGrad)" stroke="#cbd5e1" stroke-width="1"/>
+    <ellipse cx="0" cy="-85" rx="6" ry="3" fill="#f1f5f9"/>
+    <!-- Cap -->
+    <rect x="-10" y="-100" width="20" height="15" rx="1" fill="#0ea5e9"/>
+    <ellipse cx="0" cy="-100" rx="8" ry="3" fill="#38bdf8"/>
+    <!-- Toothpaste squeeze -->
+    <path d="M-5 -85 Q-8 -70 -5 -55 Q-2 -40 0 -55 Q2 -70 5 -85" fill="#ffffff" stroke="#38bdf8" stroke-width="1"/>
+    <path d="M0 -55 Q-3 -45 0 -35 Q3 -45 0 -55" fill="#38bdf8" opacity="0.3"/>
+    <text x="0" y="45" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#0369a1">TOOTHPASTE</text>
+    <text x="0" y="58" text-anchor="middle" font-family="system-ui" font-size="8" fill="#0ea5e9">120g</text>
+  </g>
+
+  <!-- Lotion bottle (bottom left) -->
+  <g transform="translate(130, 350)">
+    <path d="M-20 20 L-20 -80 Q-20 -95 0 -95 Q20 -95 20 -80 L20 20 Z" fill="url(#lotionGrad)" stroke="#fbcfe8" stroke-width="1"/>
+    <path d="M-20 -80 L-10 -95 L10 -95 L20 -80" fill="#fce7f3" opacity="0.5"/>
+    <ellipse cx="0" cy="-95" rx="12" ry="5" fill="url(#lotionGrad)" stroke="#fbcfe8" stroke-width="1"/>
+    <ellipse cx="0" cy="-90" rx="8" ry="3" fill="#fce7f3" opacity="0.5"/>
+    <!-- Pump -->
+    <rect x="-7" y="-105" width="14" height="15" rx="1" fill="#ec4899"/>
+    <ellipse cx="0" cy="-105" rx="6" ry="3" fill="#f472b6"/>
+    <text x="0" y="40" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#be185d">LOTION</text>
+    <text x="0" y="52" text-anchor="middle" font-family="system-ui" font-size="7" fill="#ec4899">400 ML</text>
+  </g>
+
+  <!-- Deodorant (bottom center) -->
+  <g transform="translate(250, 350)">
+    <path d="M-18 15 L-18 -65 Q-18 -80 0 -80 Q18 -80 18 -65 L18 15 Z" fill="url(#deoGrad)" stroke="#c7d2fe" stroke-width="1"/>
+    <path d="M-18 -65 L-8 -80 L8 -80 L18 -65" fill="#e0e7ff" opacity="0.5"/>
+    <ellipse cx="0" cy="-80" rx="10" ry="5" fill="url(#deoGrad)" stroke="#c7d2fe" stroke-width="1"/>
+    <ellipse cx="0" cy="-75" rx="6" ry="3" fill="#e0e7ff" opacity="0.5"/>
+    <!-- Stick -->
+    <rect x="-8" y="-55" width="16" height="30" rx="2" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#3730a3">DEODORANT</text>
+  </g>
+
+  <!-- Face cream (bottom right) -->
+  <g transform="translate(370, 350)">
+    <path d="M-25 15 L-25 -55 Q-25 -70 -10 -70 L10 -70 Q25 -70 25 -55 L25 15 Z" fill="#fefce8" stroke="#fde047" stroke-width="1"/>
+    <path d="M-25 -55 L-10 -70 L10 -70 L25 -55" fill="#fef3c7" opacity="0.5"/>
+    <ellipse cx="0" cy="-70" rx="12" ry="5" fill="#fefce8" stroke="#fde047" stroke-width="1"/>
+    <ellipse cx="0" cy="-65" rx="8" ry="3" fill="#fef3c7" opacity="0.5"/>
+    <!-- Jar lid -->
+    <ellipse cx="0" cy="-70" rx="20" ry="6" fill="#fde047"/>
+    <ellipse cx="0" cy="-65" rx="16" ry="4" fill="#facc15"/>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#854d0e">FACE CREAM</text>
+    <text x="0" y="45" text-anchor="middle" font-family="system-ui" font-size="7" fill="#a16207">50g</text>
+  </g>
+
+  <!-- Decorative elements -->
+  <g opacity="0.1">
+    <circle cx="50" cy="50" r="40" fill="#facc15"/>
+    <circle cx="450" cy="350" r="50" fill="#a78bfa"/>
+    <path d="M100 50 Q150 80 200 50 Q250 20 300 50 Q350 80 400 50" stroke="#a78bfa" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#facc15" opacity="0.5">
+    <polygon points="0,0 2,6 8,6 4,10 6,16 0,12 -6,16 -4,10 -8,6 -2,6" transform="translate(80, 100) scale(0.6)"/>
+    <polygon points="0,0 2,6 8,6 4,10 6,16 0,12 -6,16 -4,10 -8,6 -2,6" transform="translate(420, 120) scale(0.5)"/>
+    <polygon points="0,0 2,6 8,6 4,10 6,16 0,12 -6,16 -4,10 -8,6 -2,6" transform="translate(150, 320) scale(0.4)"/>
+  </g>
+</svg>

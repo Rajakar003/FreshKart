@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="appleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <radialGradient id="appleShadow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="black" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main apple shape -->
+  <path d="M50 0
+           C30 0 10 25 10 50
+           C10 75 30 100 50 100
+           C70 100 90 75 90 50
+           C90 25 70 0 50 0
+           Z"
+        fill="url(#appleGrad)"
+        stroke="#fde68a"
+        stroke-width="1"
+        stroke-linecap="round"/>
+
+  <!-- Apple stem -->
+  <path d="M50 5 C52 7 50 10 50 12"
+        stroke="#6b4423"
+        stroke-width="1"
+        stroke-linecap="round"/>
+  <path d="M50 12 C48 15 48 18 50 18"
+        stroke="#6b4423"
+        stroke-width="1"
+        stroke-linecap="round"/>
+
+  <!-- Apple leaf -->
+  <path d="M45 3
+           C35 15 25 25 25 35
+           C25 45 35 45 45 35
+           C55 45 65 45 65 35
+           C65 25 55 25 45 35
+           C55 25 45 15 45 3"
+        fill="#10b981"
+        stroke="#166534"
+        stroke-width="1"
+        stroke-linecap="round"/>
+
+  <!-- Apple highlight -->
+  <path d="M45 15
+           C55 25 70 35 75 45
+           C77 50 80 55 85 60
+           C88 65 88 70 85 75
+           C83 80 75 85 70 85
+           C65 85 55 80 50 75
+           C45 80 40 75 35 70
+           C35 65 40 55 45 45
+           C50 40 55 35 50 30
+           C55 25 53 20 50 15"
+        fill="white"
+        stroke="white"
+        stroke-width="0.5"/>
+
+  <!-- Apple shadow -->
+  <path d="M50 95
+           C45 100 55 100 50 95
+           C45 90 55 90 50 95"
+        fill="url(#appleShadow)"
+        stroke="black"
+        stroke-width="0.5"/>
+</svg>

@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 680" width="1260" height="680">
+  <defs>
+    <!-- Gradients for Cart, Leaves, Swooshes & Groceries -->
+    <linearGradient id="cartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#43B02A" />
+      <stop offset="50%" stop-color="#1E821E" />
+      <stop offset="100%" stop-color="#0D5913" />
+    </linearGradient>
+
+    <linearGradient id="speedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8CE03B" />
+      <stop offset="100%" stop-color="#1D831D" />
+    </linearGradient>
+
+    <linearGradient id="leafRightGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1B821B" />
+      <stop offset="100%" stop-color="#8CE026" />
+    </linearGradient>
+
+    <linearGradient id="leafLeftGrad" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#106915" />
+      <stop offset="100%" stop-color="#4EC328" />
+    </linearGradient>
+
+    <linearGradient id="freshTextGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#228B22" />
+      <stop offset="100%" stop-color="#0C5412" />
+    </linearGradient>
+
+    <linearGradient id="kartTextGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A00" />
+      <stop offset="100%" stop-color="#F25600" />
+    </linearGradient>
+
+    <linearGradient id="swooshGreenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1B7D1B" />
+      <stop offset="50%" stop-color="#68D425" />
+      <stop offset="100%" stop-color="#1B7D1B" />
+    </linearGradient>
+
+    <radialGradient id="appleGrad" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF6B6B" />
+      <stop offset="45%" stop-color="#E61919" />
+      <stop offset="100%" stop-color="#8A0707" />
+    </radialGradient>
+
+    <radialGradient id="tomatoGrad" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FF7847" />
+      <stop offset="50%" stop-color="#EB260C" />
+      <stop offset="100%" stop-color="#9E1103" />
+    </radialGradient>
+
+    <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6ECEF" />
+      <stop offset="45%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5DC" />
+    </linearGradient>
+
+    <linearGradient id="carrotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8C1A" />
+      <stop offset="100%" stop-color="#D94E00" />
+    </linearGradient>
+
+    <linearGradient id="bananaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE63B" />
+      <stop offset="100%" stop-color="#E0A800" />
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== GROCERIES INSIDE CART ==================== -->
+  <g id="groceries">
+    <!-- Fresh Lettuce / Greens -->
+    <path d="M82,235 C72,210 92,190 112,195 C115,172 142,162 162,175 C175,155 208,158 218,178 C238,168 265,175 272,195 C295,192 318,212 308,238 L250,275 L125,265 Z" fill="#5BB81D" />
+    <path d="M98,230 C92,212 110,198 125,204 C132,186 155,180 170,192 C185,175 212,178 220,196 C238,188 258,195 262,212 L210,255 L130,248 Z" fill="#82DC28" />
+
+    <!-- Milk Bottle -->
+    <g transform="rotate(14, 345, 225)">
+      <path d="M312,175 L358,175 L364,210 C376,225 380,245 380,285 L380,315 L290,315 L290,285 C290,245 294,225 306,210 Z" fill="url(#bottleGrad)" />
+      <!-- Bottle Cap -->
+      <rect x="307" y="152" width="56" height="22" rx="6" fill="#0B63CE" />
+      <rect x="307" y="155" width="56" height="6" rx="3" fill="#3B8FF3" />
+    </g>
+
+    <!-- Back Tomato -->
+    <circle cx="262" cy="262" r="40" fill="url(#tomatoGrad)" />
+    <path d="M262,226 L254,214 L262,222 L272,213 L265,225 L276,228 L263,230 Z" fill="#1C7A1C" />
+
+    <!-- Red Apple -->
+    <path d="M218,248 C185,244 162,268 164,302 C166,336 194,358 218,354 C242,358 270,336 272,302 C274,268 251,244 218,248 Z" fill="url(#appleGrad)" />
+    <!-- Apple Highlight & Leaf -->
+    <ellipse cx="192" cy="278" rx="10" ry="18" transform="rotate(-22, 192, 278)" fill="#FFFFFF" opacity="0.35" />
+    <path d="M218,252 Q216,232 226,222" stroke="#5A3312" stroke-width="5" stroke-linecap="round" fill="none" />
+    <path d="M217,242 C192,238 176,220 178,205 C196,204 214,220 217,242 Z" fill="#35A822" />
+
+    <!-- Front Tomato -->
+    <circle cx="308" cy="316" r="44" fill="url(#tomatoGrad)" />
+    <ellipse cx="290" cy="298" rx="9" ry="14" transform="rotate(-25, 290, 298)" fill="#FFFFFF" opacity="0.32" />
+    <path d="M308,278 L295,263 L306,273 L318,258 L311,274 L328,273 L312,281 L322,292 L308,283 L293,291 L304,280 L289,274 Z" fill="#187518" />
+
+    <!-- Carrot & Greens -->
+    <g transform="rotate(26, 395, 315)">
+      <!-- Carrot Tops -->
+      <path d="M392,250 L376,192 M396,250 L390,185 M400,250 L405,186 M404,250 L418,194" stroke="#37A321" stroke-width="6" stroke-linecap="round" />
+      <!-- Carrot Body -->
+      <path d="M372,252 C372,242 422,242 422,252 L404,368 C402,376 392,376 390,368 Z" fill="url(#carrotGrad)" />
+      <path d="M380,275 L398,275 M386,298 L412,298 M384,322 L402,322" stroke="#B83B00" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+    </g>
+
+    <!-- Bananas -->
+    <path d="M342,356 C392,350 436,320 462,262 L474,266 C472,328 432,368 352,374 Z" fill="#E6B200" />
+    <path d="M336,352 C386,344 432,312 456,256 L468,260 C464,322 422,360 344,366 Z" fill="url(#bananaGrad)" />
+    <path d="M455,256 L461,246 L473,250 L469,261 Z" fill="#6E4B14" />
+  </g>
+
+  <!-- ==================== SHOPPING CART & SPEED LINES ==================== -->
+  <g id="shopping-cart">
+    <!-- Speed Lines -->
+    <rect x="26" y="330" width="102" height="9" rx="4.5" fill="url(#speedGrad)" />
+    <rect x="52" y="366" width="88" height="12" rx="6" fill="url(#speedGrad)" />
+    <rect x="12" y="404" width="136" height="14" rx="7" fill="url(#speedGrad)" />
+    <rect x="26" y="446" width="132" height="16" rx="8" fill="url(#speedGrad)" />
+
+    <!-- Cart Frame & Basket -->
+    <path d="M52,292 L124,296 C136,297 143,304 147,316 L194,485 L155,492 C138,495 130,506 130,520 C130,536 142,546 158,546 L342,536 C352,535 352,520 342,520 L166,526 C158,526 154,521 156,514 C158,508 164,505 174,504 L336,488 C346,487 352,481 355,471 L380,378 C383,367 376,358 364,356 L176,338 L167,306 C161,286 148,276 126,275 L54,270 C40,269 38,291 52,292 Z" fill="url(#cartGrad)" />
+
+    <!-- Basket Grid Cutouts (Represented cleanly over basket body) -->
+    <path d="M174,344 L366,363 L342,474 L198,486 Z" fill="url(#cartGrad)" />
+    <!-- Transparent Grid Windows using Mask -->
+  </g>
+
+  <!-- Mask for Authentic Transparent Cart Grid -->
+  <defs>
+    <mask id="cartGridMask">
+      <rect x="0" y="0" width="1260" height="680" fill="white" />
+      <!-- Row 1 cutouts -->
+      <polygon points="186,368 224,372 230,398 194,395" fill="black" />
+      <polygon points="234,373 272,377 275,402 239,399" fill="black" />
+      <polygon points="282,378 318,382 318,406 284,403" fill="black" />
+      <polygon points="328,383 356,386 351,409 326,407" fill="black" />
+      <!-- Row 2 cutouts -->
+      <polygon points="197,407 233,410 239,436 205,434" fill="black" />
+      <polygon points="243,411 278,414 281,439 248,437" fill="black" />
+      <polygon points="288,415 321,418 321,442 290,440" fill="black" />
+      <polygon points="330,419 350,421 345,444 328,443" fill="black" />
+      <!-- Row 3 cutouts -->
+      <polygon points="208,446 242,448 248,472 216,471" fill="black" />
+      <polygon points="252,449 284,451 287,474 257,473" fill="black" />
+      <polygon points="294,452 323,453 323,475 296,474" fill="black" />
+    </mask>
+  </defs>
+
+  <!-- Re-render Cart with Transparent Grid Cutouts -->
+  <g mask="url(#cartGridMask)">
+    <path d="M52,292 L124,296 C136,297 143,304 147,316 L194,485 L155,492 C138,495 130,506 130,520 C130,536 142,546 158,546 L342,536 C352,535 352,520 342,520 L166,526 C158,526 154,521 156,514 C158,508 164,505 174,504 L336,488 C346,487 352,481 355,471 L380,378 C383,367 376,358 364,356 L176,338 L167,306 C161,286 148,276 126,275 L54,270 C40,269 38,291 52,292 Z" fill="url(#cartGrad)" />
+    <path d="M174,344 L366,363 L342,474 L198,486 Z" fill="url(#cartGrad)" />
+  </g>
+
+  <!-- Cart Wheels -->
+  <circle cx="188" cy="576" r="30" fill="#0E6314" />
+  <circle cx="309" cy="576" r="30" fill="#0E6314" />
+
+  <!-- ==================== SPROUT LEAVES ABOVE TEXT ==================== -->
+  <g id="brand-leaves">
+    <!-- Left Leaf -->
+    <path d="M735,342 C725,295 685,268 642,268 C655,312 695,336 735,342 Z" fill="url(#leafLeftGrad)" />
+    <!-- Right Leaf -->
+    <path d="M742,340 C742,272 785,222 842,208 C842,275 798,325 742,340 Z" fill="url(#leafRightGrad)" />
+  </g>
+
+  <!-- ==================== MAIN LOGO WORDMARK ==================== -->
+  <g id="wordmark" font-family="'Montserrat', 'Arial Black', 'Segoe UI', sans-serif" font-weight="900" font-style="italic" letter-spacing="-4">
+    <text x="372" y="502" font-size="168" fill="url(#freshTextGrad)">Fresh</text>
+    <text x="845" y="502" font-size="168" fill="url(#kartTextGrad)">Kart</text>
+  </g>
+
+  <!-- ==================== SWOOSHES & TAGLINE ==================== -->
+  <g id="tagline-section">
+    <!-- Primary Green Arch Swoosh -->
+    <path d="M372,572 C595,482 955,482 1185,572 C955,512 595,512 372,572 Z" fill="url(#swooshGreenGrad)" />
+
+    <!-- Tagline: Freshness at Your Doorstep -->
+    <text x="795" y="618" text-anchor="middle" font-family="'Segoe Script', 'Brush Script MT', 'Comic Sans MS', cursive" font-size="52" font-weight="700" font-style="italic" fill="#104A14">
+      Freshness at Your Doorstep
+    </text>
+
+    <!-- Bottom Orange Accent Swoosh -->
+    <path d="M635,652 C745,612 895,612 1012,638 C895,624 745,624 635,652 Z" fill="#F25C05" />
+  </g>
+</svg>

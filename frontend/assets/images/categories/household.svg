@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="hhBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="detergentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="cleanerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="trashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="spongeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="400" fill="url(#hhBg)"/>
+
+  <!-- Detergent bottle (left) -->
+  <g transform="translate(100, 180)">
+    <path d="M-30 50 L-30 -110 Q-30 -130 -10 -130 L10 -130 Q30 -130 30 -110 L30 50 Z" fill="url(#detergentGrad)" stroke="#bfdbfe" stroke-width="1"/>
+    <path d="M-30 -110 L-10 -130 L10 -130 L30 -110" fill="#bfdbfe" opacity="0.3")/>
+    <ellipse cx="0" cy="-130" rx="20" ry="8" fill="url(#detergentGrad)" stroke="#bfdbfe" stroke-width="1"/>
+    <ellipse cx="0" cy="-125" rx="14" ry="4" fill="#dbeafe" opacity="0.5")/>
+    <!-- Cap -->
+    <rect x="-12" y="-140" width="24" height="15" rx="1" fill="#1e40af"/>
+    <ellipse cx="0" cy="-140" rx="10" ry="3" fill="#3b82f6"/>
+    <!-- Handle -->
+    <path d="M30 -70 Q50 -60 50 -30 Q45 -10 30 -10" fill="none" stroke="#bfdbfe" stroke-width="8" stroke-linecap="round"/>
+    <path d="M30 -70 Q45 -60 45 -30 Q42 -10 30 -10" fill="none" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+    <!-- Label -->
+    <rect x="-25" y="-60" width="50" height="70" rx="2" fill="#fff" opacity="0.9")/>
+    <text x="0" y="-20" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#1e40af">DETERGENT</text>
+    <text x="0" y="-5" text-anchor="middle" font-family="system-ui" font-size="10" fill="#3b82f6">LIQUID</text>
+    <text x="0" y="12" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">2 LTR</text>
+  </g>
+
+  <!-- Surface cleaner (right) -->
+  <g transform="translate(400, 180)">
+    <path d="M-25 50 L-25 -110 Q-25 -130 -5 -130 L5 -130 Q25 -130 25 -110 L25 50 Z" fill="url(#cleanerGrad)" stroke="#facc15" stroke-width="1"/>
+    <path d="M-25 -110 L-5 -130 L5 -130 L25 -110" fill="#fde047" opacity="0.3")/>
+    <ellipse cx="0" cy="-130" rx="15" ry="8" fill="url(#cleanerGrad)" stroke="#facc15" stroke-width="1"/>
+    <ellipse cx="0" cy="-125" rx="10" ry="4" fill="#fef08a" opacity="0.5")/>
+    <!-- Spray nozzle -->
+    <rect x="-8" y="-140" width="16" height="15" rx="1" fill="#eab308"/>
+    <path d="M-5 -140 Q-8 -150 0 -150 Q8 -150 5 -140" fill="#facc15"/>
+    <circle cx="0" cy="-150" r="2" fill="#ca8a04"/>
+    <!-- Label -->
+    <rect x="-20" y="-60" width="40" height="70" rx="2" fill="#fff" opacity="0.9")/>
+    <text x="0" y="-20" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#854d0e">SURFACE</text>
+    <text x="0" y="-7" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#854d0e">CLEANER</text>
+    <text x="0" y="12" text-anchor="middle" font-family="system-ui" font-size="9" fill="#a16207">500 ML</text>
+  </g>
+
+  <!-- Paper towels (center top) -->
+  <g transform="translate(250, 130)">
+    <path d="M-55 30 L-55 -80 Q-55 -100 -35 -100 L35 -100 Q55 -100 55 -80 L55 30 Z" fill="url(#paperGrad)" stroke="#e2e8f0" stroke-width="1"/>
+    <path d="M-55 -80 L-35 -100 L35 -100 L55 -80" fill="#f1f5f9" opacity="0.5")/>
+    <!-- Paper roll pattern -->
+    <g fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.5">
+      <ellipse cx="0" cy="-90" rx="40" ry="8"/>
+      <ellipse cx="0" cy="-80" rx="35" ry="6"/>
+      <ellipse cx="0" cy="-70" rx="30" ry="5"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="4"/>
+    </g>
+    <!-- Sheet hanging -->
+    <rect x="-30" y="-80" width="60" height="110" rx="1" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5"/>
+    <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3">
+      <line x1="-20" y1="-40" x2="20" y2="-40"/>
+      <line x1="-20" y1="-10" x2="20" y2="-10"/>
+      <line x1="-20" y1="20" x2="20" y2="20"/>
+    </g>
+    <text x="0" y="50" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#475569">PAPER TOWELS</text>
+    <text x="0" y="65" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">6 ROLLS</text>
+  </g>
+
+  <!-- Toilet paper (center) -->
+  <g transform="translate(250, 260)">
+    <g fill="url(#paperGrad)" stroke="#e2e8f0" stroke-width="1">
+      <ellipse cx="-45" cy="0" rx="25" ry="25"/>
+      <ellipse cx="-30" cy="0" rx="20" ry="20" fill="#f8fafc"/>
+      <ellipse cx="0" cy="0" rx="25" ry="25"/>
+      <ellipse cx="15" cy="0" rx="20" ry="20" fill="#f8fafc"/>
+      <ellipse cx="45" cy="0" rx="25" ry="25"/>
+      <ellipse cx="60" cy="0" rx="20" ry="20" fill="#f8fafc"/>
+    </g>
+    <text x="0" y="50" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#475569">TOILET PAPER</text>
+    <text x="0" y="65" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">12 ROLLS</text>
+  </g>
+
+  <!-- Trash bags (bottom left) -->
+  <g transform="translate(130, 350)">
+    <path d="M-35 15 L-35 -50 Q-35 -70 -15 -70 L15 -70 Q35 -70 35 -50 L35 15 Z" fill="url(#trashGrad)" stroke="#334155" stroke-width="1"/>
+    <path d="M-35 -50 L-15 -70 L15 -70 L35 -50" fill="#0f172a" opacity="0.5")/>
+    <!-- Bag roll -->
+    <g stroke="#475569" stroke-width="1.5" fill="none" opacity="0.6">
+      <ellipse cx="0" cy="-60" rx="20" ry="6"/>
+      <ellipse cx="0" cy="-50" rx="18" ry="5"/>
+      <ellipse cx="0" cy="-40" rx="16" ry="4"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="4"/>
+    </g>
+    <!-- Single bag -->
+    <path d="M-20 15 L-20 -20 Q-20 -35 0 -35 Q20 -35 20 -20 L20 15 Z" fill="#1e293b" opacity="0.7") stroke="#334155" stroke-width="1"/>
+    <text x="0" y="45" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#94a3b8">TRASH BAGS</text>
+    <text x="0" y="57" text-anchor="middle" font-family="system-ui" font-size="7" fill="#64748b">30 PCS</text>
+  </g>
+
+  <!-- Sponges (bottom center) -->
+  <g transform="translate(250, 350)">
+    <g fill="url(#spongeGrad)" stroke="#fb923c" stroke-width="1">
+      <rect x="-40" y="-10" width="35" height="25" rx="4"/>
+      <rect x="-5" y="-10" width="35" height="25" rx="4"/>
+      <rect x="30" y="-10" width="35" height="25" rx="4"/>
+    </g>
+    <!-- Scrub side pattern -->
+    <g fill="#ea580c" opacity="0.4">
+      <rect x="-38" y="-8" width="31" height="21" rx="3"/>
+      <rect x="-3" y="-8" width="31" height="21" rx="3"/>
+      <rect x="32" y="-8" width="31" height="21" rx="3"/>
+    </g>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#9a3412">SPONGES</text>
+    <text x="0" y="47" text-anchor="middle" font-family="system-ui" font-size="7" fill="#ea580c">3 PACK</text>
+  </g>
+
+  <!-- Dish soap (bottom right) -->
+  <g transform="translate(370, 350)">
+    <path d="M-20 20 L-20 -70 Q-20 -85 0 -85 Q20 -85 20 -70 L20 20 Z" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+    <path d="M-20 -70 L-10 -85 L10 -85 L20 -70" fill="#86efac" opacity="0.3"/>
+    <ellipse cx="0" cy="-85" rx="12" ry="5" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+    <ellipse cx="0" cy="-80" rx="8" ry="3" fill="#bbf7d0" opacity="0.5"/>
+    <!-- Pump -->
+    <rect x="-6" y="-95" width="12" height="15" rx="1" fill="#166534")/>
+    <ellipse cx="0" cy="-95" rx="5" ry="2" fill="#22c55e")/>
+    <text x="0" y="40" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#166534">DISH SOAP</text>
+    <text x="0" y="52" text-anchor="middle" font-family="system-ui" font-size="7" fill="#22c55e">500 ML</text>
+  </g>
+
+  <!-- Decorative elements -->
+  <g opacity="0.08">
+    <circle cx="50" cy="50" r="40" fill="#3b82f6")/>
+    <circle cx="450" cy="350" r="50" fill="#facc15")/>
+    <rect x="100" y="300" width="300" height="4" rx="2" fill="#94a3b8" opacity="0.3"/>
+  </g>
+
+  <!-- Bubbles -->
+  <g fill="#bae6fd" opacity="0.4">
+    <circle cx="80" cy="380" r="8"/><circle cx="120" cy="360" r="5"/><circle cx="40" cy="340" r="6"/>
+    <circle cx="420" cy="380" r="10"/><circle cx="460" cy="350" r="7"/><circle cx="380" cy="330" r="5"/>
+  </g>
+</svg>

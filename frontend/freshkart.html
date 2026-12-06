@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FreshKart - Fresh groceries delivered to your doorstep. Shop organic fruits, vegetables, dairy, meat, and more." />
+  <title>FreshKart | Freshness at Your Doorstep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="freshkart.css" />
+</head>
+<body>
+
+  <!-- Skip to content (accessibility) -->
+  <a href="#main-content" class="fk-skip">Skip to main content</a>
+
+  <!-- Top Bar -->
+  <div class="fk-topbar" role="region" aria-label="Delivery & account bar">
+    <div class="fk-container">
+      <div class="fk-topbar-left">
+        <span>📍 Delivering to: <strong>Purulia, WB</strong></span>
+        <div class="fk-dropdown" aria-label="Change location">
+          <select aria-label="Select delivery location">
+            <option>Purulia, WB</option>
+            <option>Kolkata, WB</option>
+            <option>Delhi, DL</option>
+            <option>Mumbai, MH</option>
+            <option>Bengaluru, KA</option>
+          </select>
+        </div>
+      </div>
+      <div class="fk-topbar-right">
+        <a href="#" aria-label="Track Order">🚚 Track Order</a>
+        <span class="fk-divider">|</span>
+        <a href="#" aria-label="Help">❓ Help</a>
+        <span class="fk-divider">|</span>
+        <a href="#" aria-label="Login / Signup">👤 Login / Signup</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="fk-header">
+    <div class="fk-container fk-header-inner">
+      <a href="freshkart.html" class="fk-logo" aria-label="FreshKart - Go to homepage">
+        <img class="fk-logo-svg" src="freshkart-logo.svg" alt="FreshKart - Freshness at Your Doorstep" aria-hidden="true">
+      </a>
+
+      <div class="fk-search">
+        <svg class="fk-search-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" placeholder="Search for products..." aria-label="Search products" />
+      </div>
+
+      <div class="fk-header-actions">
+        <button class="fk-icon-btn" aria-label="Wishlist" aria-pressed="false">♡</button>
+        <a href="#" class="fk-icon-btn" aria-label="View cart (0 items)">🛒
+          <span class="fk-cart-badge" aria-hidden="true">0</span>
+        </a>
+        <button class="fk-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- Desktop navigation -->
+      <nav class="fk-nav" role="navigation" aria-label="Main navigation">
+        <a href="freshkart.html">Home</a>
+        <a href="products.html?filter=deals">Offers</a>
+        <a href="products.html?sort=rating">Best Sellers</a>
+        <a href="#">My Orders</a>
+        <a href="#">Contact Us</a>
+      </nav>
+
+      <!-- Mobile navigation panel -->
+      <nav id="mobile-menu" class="fk-mobile-menu" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+        <div class="fk-mobile-menu-inner">
+          <div class="fk-mobile-menu-header">
+            <span class="fk-mobile-menu-title">Menu</span>
+            <button class="fk-mobile-menu-close" aria-label="Close menu">✕</button>
+          </div>
+          <ul class="fk-mobile-nav">
+            <li><a href="freshkart.html">Home</a></li>
+            <li><a href="products.html?filter=deals">Offers</a></li>
+            <li><a href="products.html?sort=rating">Best Sellers</a></li>
+            <li><a href="#">My Orders</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+          <div class="fk-mobile-menu-divider"></div>
+          <ul class="fk-mobile-nav">
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Login / Signup</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="fk-mobile-menu-overlay" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content" role="main">
+
+    <!-- Hero -->
+    <section class="fk-hero fk-reveal fk-reveal--delay-1" aria-label="Hero banner">
+      <img class="fk-hero-bg" src="assets/images/hero/hero-bg.jpg" alt="Fresh groceries" />
+      <div class="fk-hero-overlay"></div>
+
+      <div class="fk-leaf fk-leaf-1" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17v2c0 3.314 2.686 6 6 6h2c3.314 0 6-2.686 6-6v-2c-3.314 0-6-2.686-6-6h-2c-3.314 0-6 2.686-6 6z"/></svg>
+      </div>
+      <div class="fk-leaf fk-leaf-2" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17v2c0 3.314 2.686 6 6 6h2c3.314 0 6-2.686 6-6v-2c-3.314 0-6-2.686-6-6h-2c-3.314 0-6 2.686-6 6z"/></svg>
+      </div>
+      <div class="fk-leaf fk-leaf-3" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17v2c0 3.314 2.686 6 6 6h2c3.314 0 6-2.686 6-6v-2c-3.314 0-6-2.686-6-6h-2c-3.314 0-6 2.686-6 6z"/></svg>
+      </div>
+
+      <div class="fk-container fk-hero-content">
+        <div class="fk-hero-text">
+          <div class="fk-hero-badge">
+            <span class="fk-badge-dot" aria-hidden="true"></span>
+            Express Delivery
+          </div>
+          <h1>Fresh Groceries<br/>Delivered to Your Door</h1>
+          <p>Healthy Food • Great Prices • Super Fast Delivery</p>
+          <div class="fk-hero-actions">
+            <a href="products.html" class="fk-btn fk-btn--primary">Shop Now →</a>
+            <a href="products.html?filter=deals" class="fk-btn fk-btn--outline-light">View Offers</a>
+          </div>
+        </div>
+
+        <div class="fk-hero-visual">
+          <div class="fk-hero-basket">
+            <svg viewBox="0 0 200 200" aria-hidden="true" width="320" height="320">
+              <defs>
+                <linearGradient id="basketGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#2e9c4f"/>
+                  <stop offset="100%" stop-color="#157d2f"/>
+                </linearGradient>
+              </defs>
+              <!-- basket weave -->
+              <path d="M30 120 L170 120 L160 170 L40 170 Z" fill="url(#basketGrad)" stroke="#157d2f" stroke-width="4"/>
+              <path d="M30 120 L170 120" stroke="#2e9c4f" stroke-width="14" stroke-linecap="round" opacity="0.35"/>
+              <!-- groceries -->
+              <g fill="#ef4444" opacity="0.95"><circle cx="78" cy="84" r="13"/><circle cx="100" cy="76" r="14"/><circle cx="122" cy="82" r="12"/></g>
+              <g fill="#fbbf24"><ellipse cx="92" cy="100" rx="12" ry="14"/><ellipse cx="128" cy="106" rx="10" ry="12"/></g>
+              <g fill="#10b981"><path d="M84 130 Q100 110 116 130 Q112 145 100 148 Q88 145 84 130 Z"/></g>
+              <g fill="#f59e0b"><path d="M64 150 Q80 135 96 150 Q92 160 80 162 Q68 160 64 150 Z"/></g>
+              <g fill="#fff" opacity="0.95"><ellipse cx="152" cy="80" rx="8" ry="20"/></g>
+              <g fill="#d97706"><path d="M170 100 Q185 70 190 100 Q188 120 170 120 Z" opacity="0.95"/></g>
+            </svg>
+          </div>
+          <div class="fk-badge-50">
+            <div class="fk-badge-50-inner">
+              <span class="big">Get Up to</span>
+              <span class="big">50%</span>
+              <span class="small">OFF</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section class="fk-categories fk-reveal fk-reveal--delay-2" aria-label="Shop by category">
+      <div class="fk-container">
+        <div class="fk-section-header">
+          <h2 class="fk-heading">Shop by Category</h2>
+          <a href="products.html" class="fk-view-all">View All →</a>
+        </div>
+        <div class="fk-category-grid" role="region" aria-label="Categories">
+          <a href="products.html?category=fruits-vegetables" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/fruits-vegetables.jpg" alt="Fresh fruits & vegetables" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Fresh Fruits &amp; Vegetables</span>
+              <span class="fk-cat-count">120 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=dairy-eggs" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/dairy-eggs.jpg" alt="Dairy & eggs" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Dairy &amp; Eggs</span>
+              <span class="fk-cat-count">85 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=staples" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/staples.jpg" alt="Staples" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Staples</span>
+              <span class="fk-cat-count">160 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=snacks" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/snacks.jpg" alt="Snacks & packed foods" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Snacks &amp; Packed Foods</span>
+              <span class="fk-cat-count">95 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=beverages" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/beverages.jpg" alt="Beverages" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Beverages</span>
+              <span class="fk-cat-count">75 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=personal-care" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/personal-care.jpg" alt="Personal care" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Personal Care</span>
+              <span class="fk-cat-count">60 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=household" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/household.jpg" alt="Household essentials" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Household Essentials</span>
+              <span class="fk-cat-count">55 items</span>
+            </div>
+          </a>
+          <a href="products.html?category=bakery" class="fk-category-card">
+            <img class="fk-cat-img" src="assets/images/categories/bakery.jpg" alt="Bakery & biscuits" />
+            <div class="fk-cat-body">
+              <span class="fk-cat-name">Bakery &amp; Biscuits</span>
+              <span class="fk-cat-count">45 items</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="fk-services fk-reveal fk-reveal--delay-3" aria-label="Service guarantees">
+      <div class="fk-container">
+        <div class="fk-service-grid">
+          <div class="fk-service">
+            <div class="fk-service-icon">🚚</div>
+            <strong>Fast Delivery</strong>
+            <span>Within 2 Hours</span>
+          </div>
+          <div class="fk-service">
+            <div class="fk-service-icon">🛡️</div>
+            <strong>100% Fresh</strong>
+            <span>&amp; Quality Products</span>
+          </div>
+          <div class="fk-service">
+            <div class="fk-service-icon">🏷️</div>
+            <strong>Best Price</strong>
+            <span>Guaranteed</span>
+          </div>
+          <div class="fk-service">
+            <div class="fk-service-icon">🎧</div>
+            <strong>24x7 Support</strong>
+            <span>Customer Care</span>
+          </div>
+          <div class="fk-service">
+            <div class="fk-service-icon">🔒</div>
+            <strong>Secure &amp; Easy</strong>
+            <span>Payments</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Deals -->
+    <section class="fk-deals fk-reveal" aria-label="Top deals">
+      <div class="fk-container">
+        <div class="fk-section-header">
+          <h2 class="fk-heading">Top Deals for You</h2>
+          <a href="products.html?filter=deals" class="fk-view-all">View All →</a>
+        </div>
+        <div class="fk-deal-grid" role="region" aria-label="Top deals">
+          <article class="fk-deal-card">
+            <span class="fk-deal-badge">17% OFF</span>
+            <img class="fk-deal-img" src="assets/images/products/apples.jpg" alt="Red Apple" />
+            <div class="fk-deal-body">
+              <div class="fk-deal-name">Red Apple (1 kg)</div>
+              <div class="fk-deal-meta">Fresh &amp; Crisp</div>
+              <div class="fk-deal-price">
+                <span class="now">₹99</span>
+                <span class="orig">₹120</span>
+              </div>
+              <button class="fk-deal-btn">Add to Cart</button>
+            </div>
+          </article>
+          <article class="fk-deal-card">
+            <span class="fk-deal-badge">18% OFF</span>
+            <img class="fk-deal-img" src="assets/images/products/tomato.jpg" alt="Fresh Tomato" />
+            <div class="fk-deal-body">
+              <div class="fk-deal-name">Fresh Tomato (1 kg)</div>
+              <div class="fk-deal-meta">Farm Fresh</div>
+              <div class="fk-deal-price">
+                <span class="now">₹49</span>
+                <span class="orig">₹60</span>
+              </div>
+              <button class="fk-deal-btn">Add to Cart</button>
+            </div>
+          </article>
+          <article class="fk-deal-card">
+            <span class="fk-deal-badge">25% OFF</span>
+            <img class="fk-deal-img" src="assets/images/products/potato.jpg" alt="Potato" />
+            <div class="fk-deal-body">
+              <div class="fk-deal-name">Potato (1 kg)</div>
+              <div class="fk-deal-meta">Staple</div>
+              <div class="fk-deal-price">
+                <span class="now">₹30</span>
+                <span class="orig">₹40</span>
+              </div>
+              <button class="fk-deal-btn">Add to Cart</button>
+            </div>
+          </article>
+          <article class="fk-deal-card">
+            <span class="fk-deal-badge">22% OFF</span>
+            <img class="fk-deal-img" src="assets/images/products/onion.jpg" alt="Onion" />
+            <div class="fk-deal-body">
+              <div class="fk-deal-name">Onion (1 kg)</div>
+              <div class="fk-deal-meta">Fresh</div>
+              <div class="fk-deal-price">
+                <span class="now">₹35</span>
+                <span class="orig">₹45</span>
+              </div>
+              <button class="fk-deal-btn">Add to Cart</button>
+            </div>
+          </article>
+          <article class="fk-deal-card">
+            <span class="fk-deal-badge">16% OFF</span>
+            <img class="fk-deal-img" src="assets/images/products/milk.jpg" alt="Amul Milk" />
+            <div class="fk-deal-body">
+              <div class="fk-deal-name">Amul Milk (500 ml)</div>
+              <div class="fk-deal-meta">Dairy</div>
+              <div class="fk-deal-price">
+                <span class="now">₹27</span>
+                <span class="orig">₹32</span>
+              </div>
+              <button class="fk-deal-btn">Add to Cart</button>
+            </div>
+          </article>
+          <article class="fk-deal-card">
+            <span class="fk-deal-badge">14% OFF</span>
+            <img class="fk-deal-img" src="assets/images/products/atta.jpg" alt="Whole Wheat Atta" />
+            <div class="fk-deal-body">
+              <div class="fk-deal-name">Whole Wheat Atta (5 kg)</div>
+              <div class="fk-deal-meta">Staple</div>
+              <div class="fk-deal-price">
+                <span class="now">₹215</span>
+                <span class="orig">₹250</span>
+              </div>
+              <button class="fk-deal-btn">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Banner -->
+    <section class="fk-banner fk-reveal" aria-label="Promotional banner">
+      <div class="fk-banner-bg" aria-hidden="true"></div>
+      <div class="fk-container fk-banner-inner">
+        <div class="fk-banner-text">
+          <h2>Healthy Life<br/>Starts with Fresh Food</h2>
+          <p>Give your family the goodness of farm-fresh produce delivered straight to your doorstep every day.</p>
+        </div>
+        <div class="fk-banner-visual">
+          <svg class="fk-banner-scooter" viewBox="0 0 400 300" aria-hidden="true">
+            <defs>
+              <linearGradient id="scootGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#157d2f"/>
+                <stop offset="100%" stop-color="#2e9c4f"/>
+              </linearGradient>
+            </defs>
+            <circle cx="75" cy="230" r="20" fill="#1f2937"/>
+            <circle cx="275" cy="230" r="20" fill="#1f2937"/>
+            <circle cx="75" cy="230" r="8" fill="#374151"/>
+            <circle cx="275" cy="230" r="8" fill="#374151"/>
+            <path d="M90 190 L130 190 L140 210 L110 220 L90 210 Z" fill="#1f2937"/>
+            <path d="M110 170 L150 170 L160 190 L110 190 Z" fill="url(#scootGrad)"/>
+            <path d="M140 170 Q170 140 200 145 Q210 150 200 170 L160 170 Z" fill="#111827"/>
+            <path d="M160 170 L200 170 L210 200 L160 200 Z" fill="#374151"/>
+            <circle cx="105" cy="160" r="14" fill="#1f2937"/>
+            <circle cx="105" cy="160" r="6" fill="#374151"/>
+            <path d="M210 150 L250 150 L255 175 L215 180 L205 175 Z" fill="#1f2937"/>
+            <path d="M230 130 L270 130 L275 155 L235 160 L225 155 Z" fill="url(#scootGrad)"/>
+            <path d="M265 130 Q290 105 310 110 Q315 112 305 130 L265 130 Z" fill="#111827"/>
+            <!-- rider -->
+            <path d="M285 115 Q295 100 305 110 Q300 125 290 130 Q280 135 285 115 Z" fill="#166534"/>
+            <circle cx="300" cy="108" r="10" fill="#eab308"/>
+            <circle cx="300" cy="108" r="4" fill="#1f2937"/>
+            <path d="M290 120 L310 125 L305 140 L285 135 Z" fill="#374151"/>
+            <path d="M285 110 L295 110 L295 125 L285 125 Z" fill="#166534"/>
+            <path d="M310 120 Q330 125 330 135 Q325 145 310 140 Q300 135 300 125 Z" fill="#111827"/>
+            <path d="M275 140 L275 150 L285 150 L285 140 Z" fill="#1f2937"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="fk-footer" role="contentinfo" aria-label="Site footer">
+    <div class="fk-container">
+      <div class="fk-footer-grid">
+        <div class="fk-footer-brand">
+          <div class="fk-logo" aria-hidden="true">
+            <img class="fk-logo-svg" src="freshkart-logo.svg" alt="FreshKart - Freshness at Your Doorstep" aria-hidden="true">
+          </div>
+          <p>Fresh groceries delivered to your doorstep. Quality you can trust, prices you'll love.</p>
+        </div>
+
+        <div class="fk-footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="fk-footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="products.html">Shop All</a></li>
+            <li><a href="products.html?sort=rating">Featured Products</a></li>
+            <li><a href="products.html?filter=deals">Weekly Deals</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="fk-footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Delivery Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="fk-footer-col fk-footer-col--span">
+          <h4>Stay Updated</h4>
+          <p>
+            Get the latest deals and recipes delivered to your inbox
+          </p>
+          <div class="fk-footer-newsletter">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" />
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fk-footer-bottom">
+        <p>© 2026 FreshKart. All rights reserved.</p>
+        <div class="fk-footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">⌂</a>
+          <a href="#" aria-label="Twitter">t</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="freshkart.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const { loadStorage, saveStorage, showToast, updateCartBadge } = window.FreshKart;
+
+      // Reveal-on-scroll animation
+      const reveals = document.querySelectorAll('.fk-reveal');
+      if (reveals.length && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('fk-reveal--active');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('fk-reveal--active'));
+      }
+
+      // Search redirect to product list page on Enter
+      const searchInput = document.querySelector('.fk-search input');
+      if (searchInput) {
+        searchInput.addEventListener('keydown', (e) => {
+          const q = searchInput.value.trim();
+          if (e.key === 'Enter' && q) {
+            e.preventDefault();
+            window.location.href = `products.html?q=${encodeURIComponent(q)}`;
+          }
+        });
+      }
+
+      // Delegated Add-to-Cart for Top Deals synced with products.html
+      const DEAL_IDS = [1, 2, 3, 4, 6, 10];
+      const dealGrid = document.querySelector('.fk-deal-grid');
+      if (dealGrid) {
+        dealGrid.addEventListener('click', (e) => {
+          const btn = e.target.closest('.fk-deal-btn');
+          const card = e.target.closest('.fk-deal-card');
+          if (!btn || !card) return;
+
+          const idx = Array.prototype.indexOf.call(dealGrid.children, card);
+          const id = DEAL_IDS[idx];
+          if (!id) return;
+
+          const cart = loadStorage('fk_cart', {});
+          cart[id] = (cart[id] || 0) + 1;
+          saveStorage('fk_cart', cart);
+          updateCartBadge(cart);
+
+          const name = card.querySelector('.fk-deal-name')?.textContent || 'Item';
+          showToast(`${name} (${cart[id]} in cart)`);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

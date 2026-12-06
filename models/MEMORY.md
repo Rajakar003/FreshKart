@@ -1,0 +1,2 @@
+- [TASK-001 Grocery Template](task-001-grocery-template.md) — Creating an online grocery HTML template following project orchestration
+- [TEST-001 Accessibility Test](test-cases/TEST-001-grocery-template-accessibility.md) — WCAG 2.1 AA accessibility validation tests

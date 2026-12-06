@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse fresh groceries by category on FreshKart. Fruits, vegetables, dairy, staples, snacks, beverages, personal care, household, and bakery." />
+  <title>FreshKart | Shop Groceries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="freshkart.css" />
+</head>
+<body>
+
+  <!-- Skip to content (accessibility) -->
+  <a href="#main-content" class="fk-skip">Skip to main content</a>
+
+  <!-- Top Bar -->
+  <div class="fk-topbar" role="region" aria-label="Delivery &amp; account bar">
+    <div class="fk-container">
+      <div class="fk-topbar-left">
+        <span>📍 Delivering to: <strong>Purulia, WB</strong></span>
+        <div class="fk-dropdown" aria-label="Change location">
+          <select aria-label="Select delivery location">
+            <option>Purulia, WB</option>
+            <option>Kolkata, WB</option>
+            <option>Delhi, DL</option>
+            <option>Mumbai, MH</option>
+            <option>Bengaluru, KA</option>
+          </select>
+        </div>
+      </div>
+      <div class="fk-topbar-right">
+        <a href="#" aria-label="Track Order">🚚 Track Order</a>
+        <span class="fk-divider">|</span>
+        <a href="#" aria-label="Help">❓ Help</a>
+        <span class="fk-divider">|</span>
+        <a href="#" aria-label="Login / Signup">👤 Login / Signup</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="fk-header">
+    <div class="fk-container fk-header-inner">
+      <a href="freshkart.html" class="fk-logo" aria-label="FreshKart - Go to homepage">
+        <img class="fk-logo-svg" src="freshkart-logo.svg" alt="FreshKart - Freshness at Your Doorstep" aria-hidden="true">
+      </a>
+
+      <div class="fk-search">
+        <svg class="fk-search-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="plp-search-input" type="search" placeholder="Search for products..." aria-label="Search products" />
+      </div>
+
+      <div class="fk-header-actions">
+        <button class="fk-icon-btn" id="header-wishlist-btn" aria-label="Wishlist" aria-pressed="false">♡</button>
+        <a href="#" class="fk-icon-btn" id="header-cart-link" aria-label="View cart (0 items)">🛒
+          <span class="fk-cart-badge" aria-hidden="true">0</span>
+        </a>
+        <button class="fk-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- Desktop navigation -->
+      <nav class="fk-nav" role="navigation" aria-label="Main navigation">
+        <a href="freshkart.html">Home</a>
+        <a href="products.html?filter=deals">Offers</a>
+        <a href="products.html?sort=rating">Best Sellers</a>
+        <a href="#">My Orders</a>
+        <a href="#">Contact Us</a>
+      </nav>
+
+      <!-- Mobile navigation panel -->
+      <nav id="mobile-menu" class="fk-mobile-menu" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+        <div class="fk-mobile-menu-inner">
+          <div class="fk-mobile-menu-header">
+            <span class="fk-mobile-menu-title">Menu</span>
+            <button class="fk-mobile-menu-close" aria-label="Close menu">✕</button>
+          </div>
+          <ul class="fk-mobile-nav">
+            <li><a href="freshkart.html">Home</a></li>
+            <li><a href="products.html?filter=deals">Offers</a></li>
+            <li><a href="products.html?sort=rating">Best Sellers</a></li>
+            <li><a href="#">My Orders</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+          <div class="fk-mobile-menu-divider"></div>
+          <ul class="fk-mobile-nav">
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Login / Signup</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="fk-mobile-menu-overlay" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content" role="main">
+
+    <!-- Category / Page Header Banner -->
+    <section class="fk-plp-banner" aria-label="Category header">
+      <div class="fk-container">
+        <nav class="fk-breadcrumb" aria-label="Breadcrumb">
+          <a href="freshkart.html">Home</a>
+          <span aria-hidden="true">›</span>
+          <a href="products.html">Categories</a>
+          <span aria-hidden="true">›</span>
+          <span id="plp-breadcrumb-current">All Products</span>
+        </nav>
+
+        <div class="fk-plp-header-row">
+          <div>
+            <h1 class="fk-plp-title" id="plp-title">All Fresh Groceries</h1>
+            <p class="fk-plp-subtitle" id="plp-subtitle">Farm-fresh produce, dairy, pantry staples, and everyday essentials delivered within 2 hours.</p>
+          </div>
+          <div class="fk-plp-count-pill" id="plp-count-pill" aria-live="polite">Showing 0 products</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Quick-Filter Chips -->
+    <section class="fk-plp-chips-wrap" aria-label="Browse categories">
+      <div class="fk-container">
+        <div class="fk-plp-chips" id="plp-category-chips" role="tablist" aria-label="Product categories"></div>
+      </div>
+    </section>
+
+    <!-- Product Listing Layout -->
+    <section class="fk-plp-main" aria-label="Product catalog">
+      <div class="fk-container fk-plp-layout">
+
+        <!-- Filters Sidebar -->
+        <aside class="fk-plp-sidebar" id="plp-sidebar" aria-label="Filter products">
+          <div class="fk-filter-header">
+            <h2>Filters</h2>
+            <button type="button" class="fk-filter-clear" id="plp-clear-filters">Clear All</button>
+          </div>
+
+          <div class="fk-filter-group">
+            <div class="fk-filter-title">Price Range</div>
+            <label class="fk-filter-option"><input type="radio" name="priceRange" value="all" checked /> All Prices</label>
+            <label class="fk-filter-option"><input type="radio" name="priceRange" value="under50" /> Under ₹50</label>
+            <label class="fk-filter-option"><input type="radio" name="priceRange" value="50to150" /> ₹50 – ₹150</label>
+            <label class="fk-filter-option"><input type="radio" name="priceRange" value="above150" /> Above ₹150</label>
+          </div>
+
+          <div class="fk-filter-group">
+            <div class="fk-filter-title">Offers &amp; Stock</div>
+            <label class="fk-filter-option"><input type="checkbox" id="filter-deals-only" /> Top Deals / On Sale</label>
+            <label class="fk-filter-option"><input type="checkbox" id="filter-instock-only" /> In Stock Only</label>
+          </div>
+
+          <div class="fk-filter-group">
+            <div class="fk-filter-title">Customer Rating</div>
+            <label class="fk-filter-option"><input type="radio" name="minRating" value="0" checked /> All Ratings</label>
+            <label class="fk-filter-option"><input type="radio" name="minRating" value="4.5" /> 4.5★ &amp; above</label>
+            <label class="fk-filter-option"><input type="radio" name="minRating" value="4.0" /> 4.0★ &amp; above</label>
+          </div>
+        </aside>
+
+        <!-- Product Results Column -->
+        <div>
+          <div class="fk-plp-toolbar">
+            <div class="fk-plp-toolbar-left">
+              <button type="button" class="fk-plp-filter-toggle" id="plp-filter-toggle" aria-expanded="false" aria-controls="plp-sidebar">
+                ⚙ Filters
+              </button>
+              <span class="fk-plp-result-text" id="plp-result-text" aria-live="polite">
+                Showing <strong>0</strong> products
+              </span>
+            </div>
+
+            <div class="fk-plp-sort">
+              <label for="plp-sort-select">Sort by:</label>
+              <select id="plp-sort-select" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="discount">Highest Discount</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="fk-plp-grid" id="plp-product-grid" role="region" aria-label="Products"></div>
+
+          <div class="fk-plp-empty" id="plp-empty-state" hidden>
+            <div class="fk-plp-empty-icon" aria-hidden="true">🥬</div>
+            <h3>No matching products found</h3>
+            <p>Try adjusting your search query, category, or active filters to discover fresh items.</p>
+            <button type="button" class="fk-btn fk-btn--primary" id="plp-reset-empty">Reset All Filters</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast feedback -->
+  <div class="fk-toast" id="fk-toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="fk-footer" role="contentinfo" aria-label="Site footer">
+    <div class="fk-container">
+      <div class="fk-footer-grid">
+        <div class="fk-footer-brand">
+          <div class="fk-logo" aria-hidden="true">
+            <img class="fk-logo-svg" src="freshkart-logo.svg" alt="FreshKart - Freshness at Your Doorstep" aria-hidden="true">
+          </div>
+          <p>Fresh groceries delivered to your doorstep. Quality you can trust, prices you'll love.</p>
+        </div>
+
+        <div class="fk-footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="fk-footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="products.html">Shop All</a></li>
+            <li><a href="products.html?sort=rating">Featured Products</a></li>
+            <li><a href="products.html?filter=deals">Weekly Deals</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="fk-footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Delivery Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="fk-footer-col fk-footer-col--span">
+          <h4>Stay Updated</h4>
+          <p>
+            Get the latest deals and recipes delivered to your inbox
+          </p>
+          <div class="fk-footer-newsletter">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" />
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fk-footer-bottom">
+        <p>© 2026 FreshKart. All rights reserved.</p>
+        <div class="fk-footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">⌂</a>
+          <a href="#" aria-label="Twitter">t</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="freshkart.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const { loadStorage, saveStorage, escapeHtml, debounce, showToast, updateCartBadge } = window.FreshKart;
+
+      const CATEGORIES = [
+        { slug: 'all', name: 'All Products', description: 'Farm-fresh produce, dairy, pantry staples, and everyday essentials delivered within 2 hours.' },
+        { slug: 'fruits-vegetables', name: 'Fresh Fruits & Vegetables', description: 'Hand-picked seasonal fruits and farm-fresh vegetables sourced daily.' },
+        { slug: 'dairy-eggs', name: 'Dairy & Eggs', description: 'Pure milk, farm eggs, artisan cheese, and creamy yogurt kept chilled.' },
+        { slug: 'staples', name: 'Staples', description: 'Whole wheat atta, aromatic basmati rice, lentils, and daily cooking essentials.' },
+        { slug: 'snacks', name: 'Snacks & Packed Foods', description: 'Crispy chips, roasted nuts, savory munchies, and quick bites.' },
+        { slug: 'beverages', name: 'Beverages', description: 'Refreshing cold-pressed juices, teas, coffees, and hydrating drinks.' },
+        { slug: 'personal-care', name: 'Personal Care', description: 'Gentle natural soaps, herbal hair care, and daily hygiene essentials.' },
+        { slug: 'household', name: 'Household Essentials', description: 'Eco-friendly cleaners, dishwashing liquids, sponges, and home supplies.' },
+        { slug: 'bakery', name: 'Bakery & Biscuits', description: 'Warm croissants, sourdough loaves, and freshly baked cookies.' }
+      ];
+
+      const RAW_PRODUCTS = [
+        { id: 1, name: 'Red Apple (1 kg)', meta: 'Fresh & Crisp', category: 'fruits-vegetables', price: 99, origPrice: 120, rating: 4.8, reviews: 142, inStock: true, image: 'assets/images/products/apples.jpg' },
+        { id: 2, name: 'Fresh Tomato (1 kg)', meta: 'Farm Fresh', category: 'fruits-vegetables', price: 49, origPrice: 60, rating: 4.6, reviews: 98, inStock: true, image: 'assets/images/products/tomato.jpg' },
+        { id: 3, name: 'Potato (1 kg)', meta: 'Staple Produce', category: 'fruits-vegetables', price: 30, origPrice: 40, rating: 4.5, reviews: 215, inStock: true, image: 'assets/images/products/potato.jpg' },
+        { id: 4, name: 'Onion (1 kg)', meta: 'Fresh Red Onion', category: 'fruits-vegetables', price: 35, origPrice: 45, rating: 4.7, reviews: 184, inStock: true, image: 'assets/images/products/onion.jpg' },
+        { id: 5, name: 'Seasonal Fruit & Veggie Basket (3 kg)', meta: 'Assorted Organic', category: 'fruits-vegetables', price: 249, origPrice: 299, rating: 4.9, reviews: 76, inStock: true, image: 'assets/images/categories/fruits-vegetables.jpg' },
+
+        { id: 6, name: 'Amul Milk (500 ml)', meta: 'Pasteurized & Fresh', category: 'dairy-eggs', price: 27, origPrice: 32, rating: 4.9, reviews: 310, inStock: true, image: 'assets/images/products/milk.jpg' },
+        { id: 7, name: 'Farm Brown Eggs (12 pcs)', meta: 'Free Range', category: 'dairy-eggs', price: 95, origPrice: 110, rating: 4.7, reviews: 124, inStock: true, image: 'assets/images/categories/dairy-eggs.jpg' },
+        { id: 8, name: 'Classic Cheddar & Curd Combo', meta: 'Dairy Pack', category: 'dairy-eggs', price: 165, origPrice: 195, rating: 4.6, reviews: 64, inStock: true, image: 'assets/images/categories/dairy-eggs.jpg' },
+        { id: 9, name: 'Full Cream Dairy Milk (1 L)', meta: 'Chilled Pack', category: 'dairy-eggs', price: 62, origPrice: null, rating: 4.8, reviews: 88, inStock: false, image: 'assets/images/products/milk.jpg' },
+
+        { id: 10, name: 'Whole Wheat Atta (5 kg)', meta: 'Chakki Fresh', category: 'staples', price: 215, origPrice: 250, rating: 4.8, reviews: 267, inStock: true, image: 'assets/images/products/atta.jpg' },
+        { id: 11, name: 'Aged Basmati Rice & Dal Pack (2 kg)', meta: 'Premium Grains', category: 'staples', price: 189, origPrice: 220, rating: 4.7, reviews: 132, inStock: true, image: 'assets/images/categories/staples.jpg' },
+        { id: 12, name: 'Whole Spices & Pulses Pantry Box', meta: 'Aromatic Staples', category: 'staples', price: 145, origPrice: 170, rating: 4.6, reviews: 59, inStock: true, image: 'assets/images/categories/staples.jpg' },
+        { id: 13, name: 'Organic Chakki Flour (1 kg)', meta: 'Stone Ground', category: 'staples', price: 48, origPrice: null, rating: 4.4, reviews: 41, inStock: true, image: 'assets/images/products/atta.jpg' },
+
+        { id: 14, name: 'Classic Salted Potato Chips (150 g)', meta: 'Crispy Kettle', category: 'snacks', price: 35, origPrice: 45, rating: 4.6, reviews: 190, inStock: true, image: 'assets/images/categories/snacks.jpg' },
+        { id: 15, name: 'Sea Salt Potato Crisps Family Pack', meta: 'Party Size (300 g)', category: 'snacks', price: 72, origPrice: 90, rating: 4.5, reviews: 82, inStock: true, image: 'assets/images/categories/snacks.jpg' },
+        { id: 16, name: 'Crunchy Savory Chips Combo (3x)', meta: 'Value Bundle', category: 'snacks', price: 110, origPrice: 135, rating: 4.3, reviews: 47, inStock: true, image: 'assets/images/categories/snacks.jpg' },
+
+        { id: 17, name: 'Fresh Valencia Orange Juice (1 L)', meta: '100% Pure Pressed', category: 'beverages', price: 120, origPrice: 150, rating: 4.8, reviews: 155, inStock: true, image: 'assets/images/categories/beverages.jpg' },
+        { id: 18, name: 'Chilled Citrus Juice Bottle (500 ml)', meta: 'No Added Sugar', category: 'beverages', price: 65, origPrice: 75, rating: 4.5, reviews: 73, inStock: true, image: 'assets/images/categories/beverages.jpg' },
+        { id: 19, name: 'Morning Citrus Refreshment Pack', meta: '2 x 500 ml', category: 'beverages', price: 115, origPrice: null, rating: 4.4, reviews: 39, inStock: true, image: 'assets/images/categories/beverages.jpg' },
+
+        { id: 20, name: 'Handmade Botanical Soap Bar (125 g)', meta: 'Natural Oils', category: 'personal-care', price: 79, origPrice: 99, rating: 4.7, reviews: 112, inStock: true, image: 'assets/images/categories/personal-care.jpg' },
+        { id: 21, name: 'Lavender & Honey Bath Soap (3 Pack)', meta: 'Gentle Care', category: 'personal-care', price: 199, origPrice: 240, rating: 4.8, reviews: 68, inStock: true, image: 'assets/images/categories/personal-care.jpg' },
+        { id: 22, name: 'Moisturizing Herbal Cleansing Bar', meta: 'Sensitive Skin', category: 'personal-care', price: 68, origPrice: null, rating: 4.3, reviews: 34, inStock: true, image: 'assets/images/categories/personal-care.jpg' },
+
+        { id: 23, name: 'All-Purpose Surface Spray (750 ml)', meta: 'Streak-Free Clean', category: 'household', price: 135, origPrice: 160, rating: 4.6, reviews: 95, inStock: true, image: 'assets/images/categories/household.jpg' },
+        { id: 24, name: 'Lemon Dishwash & Sponge Kit', meta: 'Kitchen Care', category: 'household', price: 155, origPrice: 185, rating: 4.7, reviews: 108, inStock: true, image: 'assets/images/categories/household.jpg' },
+        { id: 25, name: 'Complete Home Cleaning Combo', meta: 'Sprays + Cloth', category: 'household', price: 299, origPrice: 360, rating: 4.5, reviews: 52, inStock: true, image: 'assets/images/categories/household.jpg' },
+
+        { id: 26, name: 'Butter Croissants (4 pcs)', meta: 'Freshly Baked', category: 'bakery', price: 140, origPrice: 165, rating: 4.9, reviews: 164, inStock: true, image: 'assets/images/categories/bakery.jpg' },
+        { id: 27, name: 'Artisan Sourdough Loaf (400 g)', meta: 'Crusty & Soft', category: 'bakery', price: 110, origPrice: null, rating: 4.8, reviews: 91, inStock: true, image: 'assets/images/categories/bakery.jpg' },
+        { id: 28, name: 'Dark Chocolate Chip Cookies (6 pcs)', meta: 'Bakery Special', category: 'bakery', price: 125, origPrice: 150, rating: 4.7, reviews: 118, inStock: true, image: 'assets/images/categories/bakery.jpg' }
+      ];
+
+      const CATEGORY_MAP = Object.fromEntries(CATEGORIES.map(c => [c.slug, c]));
+      const PRODUCTS = RAW_PRODUCTS.map(p => {
+        const discount = p.origPrice > p.price ? Math.round(((p.origPrice - p.price) / p.origPrice) * 100) : 0;
+        const catName = CATEGORY_MAP[p.category].name;
+        return {
+          ...p,
+          discount,
+          catName,
+          searchKey: `${p.name} ${p.meta} ${catName}`.toLowerCase()
+        };
+      });
+      const PRODUCT_MAP = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+
+      const PRICE_TESTS = {
+        all: () => true,
+        under50: p => p.price < 50,
+        '50to150': p => p.price >= 50 && p.price <= 150,
+        above150: p => p.price > 150
+      };
+
+      const SORT_FNS = {
+        featured: (a, b) => a.id - b.id,
+        'price-asc': (a, b) => a.price - b.price,
+        'price-desc': (a, b) => b.price - a.price,
+        discount: (a, b) => b.discount - a.discount,
+        rating: (a, b) => b.rating - a.rating
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        category: CATEGORY_MAP[params.get('category')] ? params.get('category') : 'all',
+        search: params.get('q') || '',
+        priceRange: 'all',
+        dealsOnly: params.get('filter') === 'deals',
+        inStockOnly: false,
+        minRating: 0,
+        sort: SORT_FNS[params.get('sort')] ? params.get('sort') : 'featured',
+        cart: loadStorage('fk_cart', {}),
+        wishlist: new Set(loadStorage('fk_wishlist', []))
+      };
+
+      const els = {
+        title: document.getElementById('plp-title'),
+        subtitle: document.getElementById('plp-subtitle'),
+        breadcrumbCurrent: document.getElementById('plp-breadcrumb-current'),
+        countPill: document.getElementById('plp-count-pill'),
+        resultText: document.getElementById('plp-result-text'),
+        chips: document.getElementById('plp-category-chips'),
+        grid: document.getElementById('plp-product-grid'),
+        emptyState: document.getElementById('plp-empty-state'),
+        searchInput: document.getElementById('plp-search-input'),
+        dealsOnly: document.getElementById('filter-deals-only'),
+        inStockOnly: document.getElementById('filter-instock-only'),
+        sortSelect: document.getElementById('plp-sort-select'),
+        clearFilters: document.getElementById('plp-clear-filters'),
+        resetEmpty: document.getElementById('plp-reset-empty'),
+        sidebar: document.getElementById('plp-sidebar'),
+        filterToggle: document.getElementById('plp-filter-toggle')
+      };
+
+      function syncUrl() {
+        try {
+          const url = new URL(window.location.href);
+          const syncParam = (key, val, active) => active ? url.searchParams.set(key, val) : url.searchParams.delete(key);
+          syncParam('category', state.category, state.category !== 'all');
+          syncParam('q', state.search.trim(), Boolean(state.search.trim()));
+          syncParam('filter', 'deals', state.dealsOnly);
+          syncParam('sort', state.sort, state.sort !== 'featured');
+          window.history.replaceState({}, '', url.toString());
+        } catch {
+          // Ignore replaceState issues on restricted schemes
+        }
+      }
+
+      function renderActionControl(product) {
+        if (!product.inStock) {
+          return '<button type="button" class="fk-deal-btn" disabled>Out of Stock</button>';
+        }
+        const qty = state.cart[product.id] || 0;
+        const safeName = escapeHtml(product.name);
+        if (qty > 0) {
+          return `<div class="fk-qty-stepper">
+            <button type="button" data-action="dec" aria-label="Decrease quantity of ${safeName}">−</button>
+            <span>${qty} in cart</span>
+            <button type="button" data-action="inc" aria-label="Increase quantity of ${safeName}">+</button>
+          </div>`;
+        }
+        return `<button type="button" class="fk-deal-btn" data-action="add">Add to Cart</button>`;
+      }
+
+      function renderCard(product) {
+        const safeName = escapeHtml(product.name);
+        const isWished = state.wishlist.has(product.id);
+        const badgeHtml = !product.inStock
+          ? '<span class="fk-deal-badge fk-deal-badge--oos">Out of Stock</span>'
+          : product.discount > 0
+            ? `<span class="fk-deal-badge">${product.discount}% OFF</span>`
+            : '';
+
+        return `<article class="fk-deal-card" data-product-id="${product.id}">
+          <div class="fk-plp-card-media">
+            <button type="button" class="fk-plp-wish${isWished ? ' fk-plp-wish--active' : ''}" data-action="wish"
+              aria-label="${isWished ? 'Remove' : 'Add'} ${safeName} ${isWished ? 'from' : 'to'} wishlist"
+              aria-pressed="${isWished}">${isWished ? '♥' : '♡'}</button>
+            ${badgeHtml}
+            <img class="fk-deal-img" src="${product.image}" alt="${safeName}" loading="lazy" />
+          </div>
+          <div class="fk-deal-body">
+            <div class="fk-plp-cat-tag">${escapeHtml(product.catName)}</div>
+            <div class="fk-deal-name">${safeName}</div>
+            <div class="fk-deal-meta">${escapeHtml(product.meta)}</div>
+            <div class="fk-plp-rating" aria-label="Rated ${product.rating} out of 5 from ${product.reviews} reviews">
+              <span class="fk-plp-star" aria-hidden="true">★</span>
+              <strong>${product.rating.toFixed(1)}</strong>
+              <span>(${product.reviews})</span>
+            </div>
+            <div class="fk-deal-price">
+              <span class="now">₹${product.price}</span>
+              ${product.origPrice ? `<span class="orig">₹${product.origPrice}</span>` : ''}
+            </div>
+            <div class="fk-plp-action-slot">${renderActionControl(product)}</div>
+          </div>
+        </article>`;
+      }
+
+      function renderProducts() {
+        const query = state.search.trim().toLowerCase();
+        const priceTest = PRICE_TESTS[state.priceRange] || PRICE_TESTS.all;
+        const sortFn = SORT_FNS[state.sort] || SORT_FNS.featured;
+
+        const items = PRODUCTS.filter(p =>
+          (state.category === 'all' || p.category === state.category) &&
+          (!query || p.searchKey.includes(query)) &&
+          priceTest(p) &&
+          (!state.dealsOnly || p.discount > 0) &&
+          (!state.inStockOnly || p.inStock) &&
+          p.rating >= state.minRating
+        ).sort(sortFn);
+
+        const meta = CATEGORY_MAP[state.category] || CATEGORY_MAP.all;
+        const headingText = state.dealsOnly && state.category === 'all' ? 'Top Deals & Weekly Offers' : meta.name;
+        els.title.textContent = headingText;
+        els.subtitle.textContent = meta.description;
+        els.breadcrumbCurrent.textContent = headingText;
+        document.title = `FreshKart | ${headingText}`;
+
+        const noun = items.length === 1 ? 'product' : 'products';
+        els.countPill.textContent = `Showing ${items.length} ${noun}`;
+        els.resultText.innerHTML = `Showing <strong>${items.length}</strong> ${noun}`;
+
+        els.grid.hidden = items.length === 0;
+        els.emptyState.hidden = items.length > 0;
+        els.grid.innerHTML = items.length ? items.map(renderCard).join('') : '';
+      }
+
+      function syncChipsActive() {
+        els.chips.querySelectorAll('.fk-chip').forEach(btn => {
+          const active = btn.dataset.category === state.category;
+          btn.classList.toggle('fk-chip--active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+      }
+
+      function renderChipsOnce() {
+        els.chips.innerHTML = CATEGORIES.map(cat =>
+          `<button type="button" class="fk-chip${state.category === cat.slug ? ' fk-chip--active' : ''}" data-category="${cat.slug}" role="tab" aria-selected="${state.category === cat.slug}">${escapeHtml(cat.name)}</button>`
+        ).join('');
+      }
+
+      function resetAllFilters() {
+        state.category = 'all';
+        state.search = '';
+        state.priceRange = 'all';
+        state.dealsOnly = false;
+        state.inStockOnly = false;
+        state.minRating = 0;
+        state.sort = 'featured';
+
+        els.searchInput.value = '';
+        els.dealsOnly.checked = false;
+        els.inStockOnly.checked = false;
+        els.sortSelect.value = 'featured';
+        els.sidebar.querySelector('input[name="priceRange"][value="all"]').checked = true;
+        els.sidebar.querySelector('input[name="minRating"][value="0"]').checked = true;
+
+        syncChipsActive();
+        renderProducts();
+        syncUrl();
+      }
+
+      // Sync initial form controls from URL
+      els.searchInput.value = state.search;
+      els.dealsOnly.checked = state.dealsOnly;
+      els.sortSelect.value = state.sort;
+
+      // Delegated events for chips, filters, and product cards
+      els.chips.addEventListener('click', (e) => {
+        const chip = e.target.closest('[data-category]');
+        if (!chip || chip.dataset.category === state.category) return;
+        state.category = chip.dataset.category;
+        syncChipsActive();
+        renderProducts();
+        syncUrl();
+      });
+
+      els.sidebar.addEventListener('change', (e) => {
+        const target = e.target;
+        if (target.name === 'priceRange') state.priceRange = target.value;
+        else if (target.name === 'minRating') state.minRating = parseFloat(target.value) || 0;
+        else if (target.id === 'filter-deals-only') { state.dealsOnly = target.checked; syncUrl(); }
+        else if (target.id === 'filter-instock-only') state.inStockOnly = target.checked;
+        renderProducts();
+      });
+
+      els.grid.addEventListener('click', (e) => {
+        const actionEl = e.target.closest('[data-action]');
+        const card = e.target.closest('[data-product-id]');
+        if (!actionEl || !card) return;
+
+        const id = Number(card.dataset.productId);
+        const product = PRODUCT_MAP[id];
+        if (!product) return;
+
+        const action = actionEl.dataset.action;
+        if (action === 'wish') {
+          const added = !state.wishlist.has(id);
+          if (added) state.wishlist.add(id);
+          else state.wishlist.delete(id);
+
+          saveStorage('fk_wishlist', [...state.wishlist]);
+          actionEl.classList.toggle('fk-plp-wish--active', added);
+          actionEl.setAttribute('aria-pressed', String(added));
+          actionEl.setAttribute('aria-label', `${added ? 'Remove' : 'Add'} ${product.name} ${added ? 'from' : 'to'} wishlist`);
+          actionEl.textContent = added ? '♥' : '♡';
+          showToast(`${added ? 'Saved' : 'Removed'} ${product.name} ${added ? 'to' : 'from'} wishlist`);
+          return;
+        }
+
+        const curr = state.cart[id] || 0;
+        const next = action === 'dec' ? curr - 1 : curr + 1;
+        if (next <= 0) {
+          delete state.cart[id];
+          showToast(`Removed ${product.name} from cart`);
+        } else {
+          state.cart[id] = next;
+          showToast(`${product.name} (${next} in cart)`);
+        }
+        saveStorage('fk_cart', state.cart);
+        updateCartBadge(state.cart);
+        card.querySelector('.fk-plp-action-slot').innerHTML = renderActionControl(product);
+      });
+
+      els.searchInput.addEventListener('input', debounce((e) => {
+        state.search = e.target.value;
+        renderProducts();
+        syncUrl();
+      }, 150));
+
+      els.sortSelect.addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderProducts();
+        syncUrl();
+      });
+
+      els.clearFilters.addEventListener('click', resetAllFilters);
+      els.resetEmpty.addEventListener('click', resetAllFilters);
+
+      if (els.filterToggle && els.sidebar) {
+        els.filterToggle.addEventListener('click', () => {
+          const isOpen = els.sidebar.classList.toggle('fk-plp-sidebar--open');
+          els.filterToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+
+      renderChipsOnce();
+      renderProducts();
+    })();
+  </script>
+</body>
+</html>

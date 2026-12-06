@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="snacksBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="chipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="cookieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="chocolateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="nutGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="500" height="400" fill="url(#snacksBg)"/>
+
+  <!-- Potato chips bag (large, left) -->
+  <g transform="translate(130, 180)">
+    <path d="M-70 0 L-70 -160 Q-70 -180 -50 -180 L50 -180 Q70 -180 70 -160 L70 0 Z" fill="url(#chipGrad)" stroke="#fde68a" stroke-width="1"/>
+    <path d="M-70 -160 L-50 -180 L50 -180 L70 -160" fill="#fde68a" opacity="0.3"/>
+    <!-- Chips visible through window -->
+    <g fill="#fde047" opacity="0.9">
+      <ellipse cx="-30" cy="-100" rx="12" ry="6" transform="rotate(-15 -30 -100)"/>
+      <ellipse cx="10" cy="-95" rx="10" ry="5" transform="rotate(10 10 -95)"/>
+      <ellipse cx="-10" cy="-70" rx="11" ry="5" transform="rotate(5 -10 -70)"/>
+      <ellipse cx="25" cy="-80" rx="9" ry="5" transform="rotate(-10 25 -80)"/>
+      <ellipse cx="0" cy="-50" rx="10" ry="5" transform="rotate(15 0 -50)"/>
+      <ellipse cx="-25" cy="-40" rx="11" ry="5" transform="rotate(-5 -25 -40)"/>
+    </g>
+    <text x="0" y="-120" text-anchor="middle" font-family="system-ui" font-size="16" font-weight="bold" fill="#92400e">CRISPY</text>
+    <text x="0" y="-100" text-anchor="middle" font-family="system-ui" font-size="16" font-weight="bold" fill="#92400e">CHIPS</text>
+    <text x="0" y="-70" text-anchor="middle" font-family="system-ui" font-size="12" fill="#b45309">Salted • 150g</text>
+  </g>
+
+  <!-- Chocolate bar (right) -->
+  <g transform="translate(380, 170)">
+    <rect x="-45" y="-60" width="90" height="120" rx="5" fill="url(#chocolateGrad)"/>
+    <rect x="-35" y="-50" width="70" height="100" rx="3" fill="#1e1b4b" opacity="0.5"/>
+    <!-- Chocolate squares -->
+    <g fill="#371354">
+      <rect x="-30" y="-45" width="20" height="20" rx="2"/>
+      <rect x="-5" y="-45" width="20" height="20" rx="2"/>
+      <rect x="20" y="-45" width="20" height="20" rx="2"/>
+      <rect x="-30" y="-20" width="20" height="20" rx="2"/>
+      <rect x="-5" y="-20" width="20" height="20" rx="2"/>
+      <rect x="20" y="-20" width="20" height="20" rx="2"/>
+      <rect x="-30" y="5" width="20" height="20" rx="2"/>
+      <rect x="-5" y="5" width="20" height="20" rx="2"/>
+      <rect x="20" y="5" width="20" height="20" rx="2"/>
+      <rect x="-30" y="30" width="20" height="20" rx="2"/>
+      <rect x="-5" y="30" width="20" height="20" rx="2"/>
+      <rect x="20" y="30" width="20" height="20" rx="2"/>
+    </g>
+    <text x="0" y="75" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#fde047">DARK CHOCOLATE</text>
+    <text x="0" y="90" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fde68a">70% Cocoa • 100g</text>
+  </g>
+
+  <!-- Cookies (center) -->
+  <g transform="translate(250, 280)">
+    <g fill="url(#cookieGrad)" stroke="#fde047" stroke-width="1">
+      <circle cx="-40" cy="0" r="28"/>
+      <circle cx="15" cy="-10" r="28"/>
+      <circle cx="60" cy="0" r="28"/>
+      <circle cx="-12" cy="-40" r="28"/>
+      <circle cx="35" cy="-50" r="28"/>
+    </g>
+    <!-- Chocolate chips -->
+    <g fill="#1e1b4b">
+      <circle cx="-45" cy="-8" r="3"/><circle cx="-35" cy="5" r="3"/><circle cx="-25" cy="-12" r="3"/>
+      <circle cx="10" cy="-15" r="3"/><circle cx="20" cy="-5" r="3"/><circle cx="28" cy="-12" r="3"/>
+      <circle cx="55" cy="-8" r="3"/><circle cx="65" cy="5" r="3"/><circle cx="72" cy="-12" r="3"/>
+      <circle cx="-18" cy="-45" r="3"/><circle cx="-5" cy="-38" r="3"/><circle cx="30" cy="-55" r="3"/>
+      <circle cx="42" cy="-48" r="3"/><circle cx="50" cy="-42" r="3"/>
+    </g>
+  </g>
+
+  <!-- Nuts mix (bottom left) -->
+  <g transform="translate(120, 350)">
+    <path d="M-50 10 L-50 -40 Q-50 -60 -30 -60 L30 -60 Q50 -60 50 -40 L50 10 Z" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+    <path d="M-50 -40 L-30 -60 L30 -60 L50 -40" fill="#fde68a" opacity="0.3"/>
+    <!-- Assorted nuts -->
+    <g fill="url(#nutGrad)">
+      <ellipse cx="-30" cy="-30" rx="8" ry="5" transform="rotate(-20 -30 -30)"/>
+      <ellipse cx="-10" cy="-25" rx="7" ry="4" transform="rotate(15 -10 -25)"/>
+      <ellipse cx="10" cy="-30" rx="8" ry="5" transform="rotate(-10 10 -30)"/>
+      <ellipse cx="30" cy="-25" rx="7" ry="4" transform="rotate(20 30 -25)"/>
+      <ellipse cx="-20" cy="-10" rx="7" ry="4" transform="rotate(5 -20 -10)"/>
+      <ellipse cx="0" cy="-5" rx="8" ry="5" transform="rotate(-15 0 -5)"/>
+      <ellipse cx="20" cy="-10" rx="7" ry="4" transform="rotate(10 20 -10)"/>
+      <ellipse cx="-35" cy="-15" rx="7" ry="4" transform="rotate(-5 -35 -15)"/>
+    </g>
+    <text x="0" y="25" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#92400e">MIXED NUTS</text>
+  </g>
+
+  <!-- Popcorn (bottom center) -->
+  <g transform="translate(250, 350)">
+    <path d="M-45 15 L-45 -50 Q-45 -70 -25 -70 L25 -70 Q45 -70 45 -50 L45 15 Z" fill="#fff8e7" stroke="#fde68a" stroke-width="1"/>
+    <path d="M-45 -50 L-25 -70 L25 -70 L45 -50" fill="#fef3c7" opacity="0.5"/>
+    <!-- Popcorn kernels -->
+    <g fill="#fefce8" stroke="#fde047" stroke-width="0.5">
+      <circle cx="-30" cy="-40" r="6"/><circle cx="-5" cy="-35" r="7"/><circle cx="20" cy="-42" r="6"/>
+      <circle cx="-15" cy="-20" r="7"/><circle cx="10" cy="-15" r="7"/><circle cx="30" cy="-22" r="6"/>
+      <circle cx="-25" cy="0" r="7"/><circle cx="5" cy="5" r="7"/><circle cx="25" cy="-2" r="6"/>
+    </g>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#92400e">POPCORN</text>
+  </g>
+
+  <!-- Biscuits (bottom right) -->
+  <g transform="translate(380, 350)">
+    <rect x="-35" y="-50" width="70" height="70" rx="4" fill="#fefce8" stroke="#fde68a" stroke-width="1"/>
+    <rect x="-30" y="-45" width="60" height="60" rx="3" fill="#fef3c7" opacity="0.5"/>
+    <!-- Biscuit pattern -->
+    <g fill="#fde047" opacity="0.6">
+      <circle cx="-20" cy="-30" r="3"/><circle cx="0" cy="-30" r="3"/><circle cx="20" cy="-30" r="3"/>
+      <circle cx="-20" cy="-10" r="3"/><circle cx="0" cy="-10" r="3"/><circle cx="20" cy="-10" r="3"/>
+      <circle cx="-20" cy="10" r="3"/><circle cx="0" cy="10" r="3"/><circle cx="20" cy="10" r="3"/>
+    </g>
+    <text x="0" y="25" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#92400e">BISCUITS</text>
+  </g>
+
+  <!-- Decorative elements -->
+  <g opacity="0.1">
+    <circle cx="50" cy="50" r="40" fill="#facc15"/>
+    <circle cx="450" cy="350" r="50" fill="#fb923c"/>
+    <path d="M50 350 Q100 300 150 350 Q200 300 250 350" stroke="#facc15" stroke-width="3" fill="none"/>
+  </g>
+</svg>

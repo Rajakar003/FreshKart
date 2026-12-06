@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="bevBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="juiceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="sodaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="teaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+    <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f2d25"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="400" fill="url(#bevBg)"/>
+
+  <!-- Water bottles (left) -->
+  <g transform="translate(100, 200)">
+    <!-- Large bottle -->
+    <path d="M-20 40 L-20 -100 Q-20 -120 0 -120 Q20 -120 20 -100 L20 -40 Q20 -60 0 -60 Q-20 -60 -20 -40 L-20 40 Z" fill="url(#waterGrad)" opacity="0.7" stroke="#0ea5e9" stroke-width="1"/>
+    <ellipse cx="0" cy="-120" rx="18" ry="8" fill="url(#waterGrad)" opacity="0.5" stroke="#0ea5e9" stroke-width="1"/>
+    <ellipse cx="0" cy="-115" rx="12" ry="4" fill="#bae6fd" opacity="0.6"/>
+    <!-- Cap -->
+    <rect x="-10" y="-130" width="20" height="15" rx="1" fill="#0369a1"/>
+    <text x="0" y="50" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#0369a1">MINERAL WATER</text>
+    <text x="0" y="65" text-anchor="middle" font-family="system-ui" font-size="9" fill="#0ea5e9">1.5 LTR</text>
+  </g>
+
+  <g transform="translate(100, 320)">
+    <!-- Small bottles -->
+    <g fill="url(#waterGrad)" opacity="0.7" stroke="#0ea5e9" stroke-width="0.5">
+      <path d="M-35 0 L-35 -70 Q-35 -85 -20 -85 Q-5 -85 -5 -70 L-5 0 Z"/>
+      <path d="M5 0 L5 -70 Q5 -85 20 -85 Q35 -85 35 -70 L35 0 Z"/>
+    </g>
+    <g fill="#bae6fd" opacity="0.5">
+      <ellipse cx="-20" cy="-85" rx="13" ry="5"/>
+      <ellipse cx="20" cy="-85" rx="13" ry="5"/>
+      <ellipse cx="-20" cy="-80" rx="8" ry="3"/>
+      <ellipse cx="20" cy="-80" rx="8" ry="3"/>
+    </g>
+    <g fill="#0369a1">
+      <rect x="-25" y="-95" width="10" height="10" rx="1"/>
+      <rect x="15" y="-95" width="10" height="10" rx="1"/>
+    </g>
+  </g>
+
+  <!-- Orange juice (center top) -->
+  <g transform="translate(250, 160)">
+    <path d="M-35 30 L-35 -90 Q-35 -110 -15 -110 L15 -110 Q35 -110 35 -90 L35 30 Z" fill="url(#juiceGrad)" opacity="0.8" stroke="#fb923c" stroke-width="1"/>
+    <path d="M-35 -90 L-15 -110 L15 -110 L35 -90" fill="#fed7aa" opacity="0.5"/>
+    <ellipse cx="0" cy="-110" rx="15" ry="8" fill="url(#juiceGrad)" opacity="0.5" stroke="#fb923c" stroke-width="1"/>
+    <ellipse cx="0" cy="-105" rx="10" ry="4" fill="#fed7aa" opacity="0.6"/>
+    <!-- Cap -->
+    <rect x="-12" y="-120" width="24" height="15" rx="1" fill="#ea580c"/>
+    <text x="0" y="45" text-anchor="middle" font-family="system-ui" font-size="11" font-weight="bold" fill="#9a3412">ORANGE JUICE</text>
+    <text x="0" y="60" text-anchor="middle" font-family="system-ui" font-size="9" fill="#ea580c">100% Natural • 1L</text>
+    <!-- Orange slice decoration -->
+    <g transform="translate(50, -30)">
+      <circle cx="0" cy="0" r="18" fill="#fb923c"/>
+      <circle cx="0" cy="0" r="12" fill="#fed7aa"/>
+      <g stroke="#ea580c" stroke-width="1.5" fill="none">
+        <line x1="0" y1="-12" x2="0" y2="12"/>
+        <line x1="-12" y1="0" x2="12" y2="0"/>
+        <line x1="-8.5" y1="-8.5" x2="8.5" y2="8.5"/>
+        <line x1="-8.5" y1="8.5" x2="8.5" y2="-8.5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Soda cans (right) -->
+  <g transform="translate(400, 200)">
+    <g fill="url(#sodaGrad)" stroke="#ef4444" stroke-width="1">
+      <path d="M-20 20 L-20 -90 Q-20 -105 0 -105 Q20 -105 20 -90 L20 20 Z"/>
+      <ellipse cx="0" cy="-105" rx="18" ry="6" fill="#fecaca"/>
+      <ellipse cx="0" cy="-100" rx="12" ry="3" fill="#fca5a5"/>
+    </g>
+    <g transform="translate(40, 0)" fill="url(#sodaGrad)" stroke="#ef4444" stroke-width="1">
+      <path d="M-20 20 L-20 -90 Q-20 -105 0 -105 Q20 -105 20 -90 L20 20 Z"/>
+      <ellipse cx="0" cy="-105" rx="18" ry="6" fill="#fecaca"/>
+      <ellipse cx="0" cy="-100" rx="12" ry="3" fill="#fca5a5"/>
+    </g>
+    <g transform="translate(-40, 0)" fill="url(#sodaGrad)" stroke="#ef4444" stroke-width="1">
+      <path d="M-20 20 L-20 -90 Q-20 -105 0 -105 Q20 -105 20 -90 L20 20 Z"/>
+      <ellipse cx="0" cy="-105" rx="18" ry="6" fill="#fecaca"/>
+      <ellipse cx="0" cy="-100" rx="12" ry="3" fill="#fca5a5"/>
+    </g>
+    <text x="0" y="40" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#991b1b">COLD DRINKS</text>
+  </g>
+
+  <!-- Tea boxes (bottom left) -->
+  <g transform="translate(130, 350)">
+    <g fill="url(#teaGrad)" stroke="#86efac" stroke-width="1">
+      <rect x="-35" y="-45" width="65" height="65" rx="3"/>
+      <rect x="-30" y="-40" width="55" height="55" rx="2" fill="#dcfce7" opacity="0.5"/>
+      <text x="-3" y="-5" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#166534">TEA</text>
+      <text x="-3" y="8" text-anchor="middle" font-family="system-ui" font-size="8" fill="#22c55e">GREEN</text>
+    </g>
+    <g transform="translate(75, 0)" fill="url(#teaGrad)" stroke="#86efac" stroke-width="1">
+      <rect x="-35" y="-45" width="65" height="65" rx="3"/>
+      <rect x="-30" y="-40" width="55" height="55" rx="2" fill="#dcfce7" opacity="0.5"/>
+      <text x="-3" y="-5" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="bold" fill="#166534">TEA</text>
+      <text x="-3" y="8" text-anchor="middle" font-family="system-ui" font-size="8" fill="#22c55e">BLACK</text>
+    </g>
+  </g>
+
+  <!-- Coffee (bottom center) -->
+  <g transform="translate(250, 350)">
+    <path d="M-30 15 L-30 -55 Q-30 -70 -15 -70 L15 -70 Q30 -70 30 -55 L30 15 Z" fill="url(#coffeeGrad)" stroke="#292524" stroke-width="1"/>
+    <ellipse cx="0" cy="-70" rx="15" ry="6" fill="#3f2d25"/>
+    <ellipse cx="0" cy="-65" rx="10" ry="3" fill="#57534e"/>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#fde047">COFFEE</text>
+    <text x="0" y="48" text-anchor="middle" font-family="system-ui" font-size="8" fill="#fde68a">Premium Roast</text>
+  </g>
+
+  <!-- Energy drink (bottom right) -->
+  <g transform="translate(370, 350)">
+    <path d="M-20 10 L-20 -60 Q-20 -75 0 -75 Q20 -75 20 -60 L20 10 Z" fill="#fef08a" stroke="#facc15" stroke-width="1"/>
+    <ellipse cx="0" cy="-75" rx="15" ry="6" fill="#fde047"/>
+    <ellipse cx="0" cy="-70" rx="10" ry="3" fill="#facc15"/>
+    <text x="0" y="25" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="bold" fill="#854d0e">ENERGY</text>
+    <text x="0" y="35" text-anchor="middle" font-family="system-ui" font-size="7" fill="#a16207">DRINK</text>
+  </g>
+
+  <!-- Decorative bubbles/splashes -->
+  <g fill="#bae6fd" opacity="0.4">
+    <circle cx="50" cy="350" r="8"/><circle cx="80" cy="320" r="5"/><circle cx="30" cy="300" r="6"/>
+    <circle cx="450" cy="380" r="10"/><circle cx="420" cy="350" r="7"/><circle cx="470" cy="330" r="5"/>
+    <circle cx="250" cy="50" r="12"/><circle cx="280" cy="30" r="8"/><circle cx="220" cy="40" r="6"/>
+  </g>
+
+  <!-- Leaf accents -->
+  <g fill="#22c55e" opacity="0.3">
+    <ellipse cx="60" cy="80" rx="15" ry="7" transform="rotate(-20 60 80)"/>
+    <ellipse cx="440" cy="70" rx="12" ry="6" transform="rotate(25 440 70)"/>
+  </g>
+</svg>

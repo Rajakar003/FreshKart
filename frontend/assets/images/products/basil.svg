@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="basilGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <radialGradient id="basilShadow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="black" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main basil bunch shape -->
+  <path d="M50 5
+           C40 5 30 15 25 30
+           C20 45 25 65 35 75
+           C45 85 55 80 65 70
+           C75 60 70 45 70 30
+           C70 20 60 10 50 5
+           Z" fill="url(#basilGrad)" stroke="#15803d" stroke-width="1"/>
+
+  <!-- Basil leaves -->
+  <g fill="#16a34a" opacity="0.9">
+    <ellipse cx="30" cy="35" rx="12" ry="7" transform="rotate(-30 30 35)"/>
+    <ellipse cx="70" cy="35" rx="12" ry="7" transform="rotate(30 70 35)"/>
+    <ellipse cx="30" cy="55" rx="11" ry="6" transform="rotate(-20 30 55)"/>
+    <ellipse cx="70" cy="55" rx="11" ry="6" transform="rotate(20 70 55)"/>
+    <ellipse cx="50" cy="45" rx="10" ry="6"/>
+    <ellipse cx="50" cy="65" rx="9" ry="5" transform="rotate(10 50 65)"/>
+  </g>
+
+  <!-- Basil veins -->
+  <g stroke="#166534" stroke-width="0.5" fill="none" opacity="0.5">
+    <path d="M30 35 Q35 40 30 45"/>
+    <path d="M70 35 Q65 40 70 45"/>
+    <path d="M30 55 Q35 60 30 65"/>
+    <path d="M70 55 Q65 60 70 65"/>
+    <path d="M50 45 Q50 50 50 55"/>
+  </g>
+
+  <!-- Stem -->
+  <path d="M50 5 Q50 0 50 -5 Q50 -10 48 -10 Q46 -10 46 -5 Q46 0 50 0" stroke="#15803d" stroke-width="1.5" fill="none"/>
+
+  <!-- Highlight -->
+  <path d="M40 20 Q50 25 60 20 Q65 30 65 40 Q60 50 50 55 Q40 60 35 50 Q30 40 35 30 Q40 25 40 20" fill="#bef264" opacity="0.3"/>
+
+  <!-- Shadow -->
+  <ellipse cx="50" cy="92" rx="25" ry="4" fill="#15803d" opacity="0.2"/>
+</svg>

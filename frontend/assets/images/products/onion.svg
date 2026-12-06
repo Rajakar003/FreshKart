@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="onionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="onionShadow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="black" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main onion shape -->
+  <path d="M50 5
+           C25 5 5 35 5 55
+           C5 75 25 95 50 95
+           C75 95 95 75 95 60
+           C95 50 95 40 90 30
+           C85 20 75 15 50 10
+           C55 5 40 5 50 5
+           Z" fill="url(#onionGrad)" stroke="#f59e0b" stroke-width="1"/>
+
+  <!-- Onion layers -->
+  <g fill="url(#onionGrad)" opacity="0.5">
+    <path d="M50 5 C45 10 40 15 40 25 Q40 35 45 40 Q50 45 55 40 Q60 40 65 40 Q70 35 75 25 Q75 15 70 10 50 5"/>
+    <path d="M50 5 C55 10 60 15 65 25 Q70 35 75 40 Q80 45 85 40 Q90 40 85 35 Q80 30 75 20 Q70 15 65 10 50 5"/>
+  </g>
+
+  <!-- Onion highlights -->
+  <path d="M35 15 Q45 25 55 20 Q58 30 58 35 Q55 45 45 50 Q35 50 35 45" fill="#fee2e2" opacity="0.5"/>
+  <path d="M35 15 Q25 20 35 15 Q30 30 35 30 Q40 30 55 30 Q60 30 65 25 Q65 20 55 15 Q50 15 35 15" fill="#fecaca" opacity="0.4"/>
+
+  <!-- Onion shadow -->
+  <path d="M50 95 C45 100 55 100 50 95 C45 90 55 90 50 95" fill="#fecaca" opacity="0.2"/>
+
+  <!-- Stem -->
+  <path d="M50 5 Q50 0 52 0 Q52 5 Q50 5" stroke="#b45309" stroke-width="1" fill="none"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="potatoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="potatoShadow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="black" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main potato shape (irregular oval) -->
+  <path d="M50 10
+           C20 10 5 35 5 55
+           C5 75 20 95 50 95
+           C70 95 85 75 90 60
+           C92 50 92 40 85 30
+           C80 20 70 10 50 10
+           Z" fill="url(#potatoGrad)" stroke="#d97706" stroke-width="1"/>
+
+  <!-- Potato eyes/dimples -->
+  <g fill="#b45309" opacity="0.5">
+    <ellipse cx="35" cy="40" rx="4" ry="2" transform="rotate(-15 35 40)"/>
+    <ellipse cx="60" cy="38" rx="3.5" ry="2" transform="rotate(10 60 38)"/>
+    <ellipse cx="45" cy="60" rx="3" ry="1.5" transform="rotate(5 45 60)"/>
+    <ellipse cx="55" cy="55" rx="3" ry="1.5" transform="rotate(-10 55 55)"/>
+    <ellipse cx="30" cy="55" rx="2.5" ry="1.5" transform="rotate(15 30 55)"/>
+    <ellipse cx="70" cy="50" rx="2.5" ry="1.5" transform="rotate(-5 70 50)"/>
+  </g>
+
+  <!-- Potato skin texture -->
+  <g stroke="#b45309" stroke-width="0.5" opacity="0.3" fill="none">
+    <path d="M25 50 Q35 45 45 50 Q55 55 65 50"/>
+    <path d="M20 60 Q35 58 50 60 Q65 62 80 60"/>
+    <path d="M30 40 Q40 35 50 40 Q60 45 70 40"/>
+  </g>
+
+  <!-- Highlight -->
+  <path d="M25 25 Q40 30 55 25 Q58 35 55 45 Q40 55 25 45 Q22 35 25 25" fill="#fefce8" opacity="0.4"/>
+
+  <!-- Shadow -->
+  <ellipse cx="50" cy="95" rx="30" ry="5" fill="#d97706" opacity="0.2"/>
+</svg>
